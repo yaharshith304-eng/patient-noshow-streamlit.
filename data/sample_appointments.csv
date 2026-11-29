@@ -1,0 +1,13 @@
+PatientID,PatientName,Department,WaitingDays,AppointmentWeekday,ScheduledWeekday,AppointmentMonth
+PT-1001,Eleanor Vance,Cardiology,2,Monday,Saturday,May
+PT-1002,Marcus Reed,Orthopedics,24,Friday,Monday,June
+PT-1003,Sophia Chen,Dermatology,4,Wednesday,Friday,April
+PT-1004,James Miller,Neurology,45,Tuesday,Thursday,July
+PT-1005,Amina Patel,Pediatrics,0,Thursday,Thursday,May
+PT-1006,David Kim,General Medicine,18,Monday,Wednesday,August
+PT-1007,Chloe Bennett,Endocrinology,35,Friday,Monday,September
+PT-1008,Robert Taylor,Ophthalmology,1,Tuesday,Monday,May
+PT-1009,Fatima Al-Mansoor,Gynecology,12,Wednesday,Monday,June
+PT-1010,Lucas Garcia,Cardiology,55,Thursday,Friday,October
+PT-1011,Sarah Connor,General Medicine,7,Friday,Friday,November
+PT-1012,Alexander Wright,Oncology,3,Monday,Friday,December

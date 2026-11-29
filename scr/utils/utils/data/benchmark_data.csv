@@ -1,0 +1,1201 @@
+AppointmentID,Department,WaitingDays,AppointmentWeekday,AppointmentWeekdayName,ScheduledWeekday,ScheduledWeekdayName,AppointmentMonth,NoShow,Status
+APT-20000,Gynecology,13,3,Thursday,2,Wednesday,12,1,No-Show
+APT-20001,General Medicine,7,4,Friday,3,Thursday,6,0,Attended
+APT-20002,Orthopedics,6,4,Friday,3,Thursday,4,1,No-Show
+APT-20003,Orthopedics,6,4,Friday,0,Monday,2,1,No-Show
+APT-20004,Cardiology,28,2,Wednesday,0,Monday,8,1,No-Show
+APT-20005,Ophthalmology,16,4,Friday,1,Tuesday,4,1,No-Show
+APT-20006,Dermatology,5,3,Thursday,1,Tuesday,9,0,Attended
+APT-20007,Dermatology,13,0,Monday,1,Tuesday,7,0,Attended
+APT-20008,Cardiology,10,2,Wednesday,3,Thursday,12,0,Attended
+APT-20009,Dermatology,0,3,Thursday,0,Monday,2,0,Attended
+APT-20010,Pediatrics,2,1,Tuesday,0,Monday,4,0,Attended
+APT-20011,Dermatology,11,2,Wednesday,1,Tuesday,5,1,No-Show
+APT-20012,Dermatology,26,3,Thursday,3,Thursday,3,0,Attended
+APT-20013,Dermatology,7,0,Monday,0,Monday,9,0,Attended
+APT-20014,Pediatrics,5,2,Wednesday,2,Wednesday,5,0,Attended
+APT-20015,Ophthalmology,9,3,Thursday,1,Tuesday,2,0,Attended
+APT-20016,Dermatology,4,2,Wednesday,4,Friday,11,0,Attended
+APT-20017,Neurology,6,0,Monday,4,Friday,3,1,No-Show
+APT-20018,Pediatrics,8,0,Monday,1,Tuesday,9,0,Attended
+APT-20019,Cardiology,2,1,Tuesday,0,Monday,7,0,Attended
+APT-20020,General Medicine,17,4,Friday,1,Tuesday,2,1,No-Show
+APT-20021,Cardiology,2,1,Tuesday,1,Tuesday,9,0,Attended
+APT-20022,General Medicine,10,2,Wednesday,3,Thursday,4,0,Attended
+APT-20023,Gynecology,16,1,Tuesday,3,Thursday,9,0,Attended
+APT-20024,Cardiology,10,1,Tuesday,3,Thursday,2,1,No-Show
+APT-20025,Neurology,7,4,Friday,3,Thursday,12,1,No-Show
+APT-20026,General Medicine,6,3,Thursday,1,Tuesday,10,0,Attended
+APT-20027,General Medicine,5,0,Monday,0,Monday,12,1,No-Show
+APT-20028,Orthopedics,20,1,Tuesday,3,Thursday,4,0,Attended
+APT-20029,General Medicine,11,0,Monday,1,Tuesday,5,0,Attended
+APT-20030,General Medicine,5,2,Wednesday,3,Thursday,2,0,Attended
+APT-20031,Orthopedics,4,3,Thursday,1,Tuesday,10,0,Attended
+APT-20032,Dermatology,14,0,Monday,0,Monday,1,0,Attended
+APT-20033,Dermatology,20,1,Tuesday,5,Saturday,7,1,No-Show
+APT-20034,Orthopedics,18,1,Tuesday,0,Monday,10,1,No-Show
+APT-20035,Pediatrics,3,4,Friday,4,Friday,1,0,Attended
+APT-20036,Gynecology,6,5,Saturday,4,Friday,11,0,Attended
+APT-20037,General Medicine,5,0,Monday,3,Thursday,11,0,Attended
+APT-20038,General Medicine,7,3,Thursday,2,Wednesday,8,0,Attended
+APT-20039,Orthopedics,17,1,Tuesday,2,Wednesday,3,0,Attended
+APT-20040,Orthopedics,24,1,Tuesday,4,Friday,10,1,No-Show
+APT-20041,Pediatrics,12,3,Thursday,1,Tuesday,6,1,No-Show
+APT-20042,Neurology,4,4,Friday,2,Wednesday,7,1,No-Show
+APT-20043,Dermatology,8,4,Friday,2,Wednesday,10,0,Attended
+APT-20044,Cardiology,28,2,Wednesday,1,Tuesday,1,1,No-Show
+APT-20045,Neurology,9,1,Tuesday,1,Tuesday,6,0,Attended
+APT-20046,Ophthalmology,6,3,Thursday,1,Tuesday,7,0,Attended
+APT-20047,Dermatology,7,1,Tuesday,2,Wednesday,6,0,Attended
+APT-20048,General Medicine,11,2,Wednesday,4,Friday,4,0,Attended
+APT-20049,Ophthalmology,3,1,Tuesday,0,Monday,1,1,No-Show
+APT-20050,Neurology,5,3,Thursday,4,Friday,11,0,Attended
+APT-20051,Orthopedics,18,1,Tuesday,3,Thursday,9,0,Attended
+APT-20052,Pediatrics,11,0,Monday,3,Thursday,4,1,No-Show
+APT-20053,Dermatology,9,4,Friday,2,Wednesday,7,1,No-Show
+APT-20054,Pediatrics,19,0,Monday,3,Thursday,7,0,Attended
+APT-20055,Ophthalmology,4,2,Wednesday,0,Monday,2,1,No-Show
+APT-20056,Dermatology,6,1,Tuesday,3,Thursday,1,0,Attended
+APT-20057,Gynecology,11,0,Monday,0,Monday,8,0,Attended
+APT-20058,Gynecology,11,0,Monday,4,Friday,8,1,No-Show
+APT-20059,Neurology,1,0,Monday,5,Saturday,7,0,Attended
+APT-20060,General Medicine,5,4,Friday,1,Tuesday,8,1,No-Show
+APT-20061,Gynecology,7,1,Tuesday,0,Monday,3,0,Attended
+APT-20062,Gynecology,12,4,Friday,3,Thursday,11,1,No-Show
+APT-20063,Cardiology,11,2,Wednesday,1,Tuesday,2,0,Attended
+APT-20064,Pediatrics,8,1,Tuesday,4,Friday,7,0,Attended
+APT-20065,Pediatrics,0,2,Wednesday,0,Monday,8,1,No-Show
+APT-20066,Gynecology,8,2,Wednesday,0,Monday,1,0,Attended
+APT-20067,Cardiology,9,3,Thursday,4,Friday,12,0,Attended
+APT-20068,Pediatrics,47,1,Tuesday,3,Thursday,10,1,No-Show
+APT-20069,Pediatrics,7,1,Tuesday,4,Friday,9,0,Attended
+APT-20070,Dermatology,11,4,Friday,1,Tuesday,11,0,Attended
+APT-20071,Dermatology,21,4,Friday,3,Thursday,4,1,No-Show
+APT-20072,Cardiology,16,4,Friday,2,Wednesday,12,1,No-Show
+APT-20073,Ophthalmology,25,1,Tuesday,2,Wednesday,4,0,Attended
+APT-20074,General Medicine,1,3,Thursday,3,Thursday,3,0,Attended
+APT-20075,Neurology,2,2,Wednesday,2,Wednesday,6,0,Attended
+APT-20076,Gynecology,4,2,Wednesday,1,Tuesday,1,0,Attended
+APT-20077,Gynecology,1,0,Monday,1,Tuesday,6,0,Attended
+APT-20078,Neurology,9,2,Wednesday,3,Thursday,2,0,Attended
+APT-20079,Gynecology,3,0,Monday,0,Monday,9,0,Attended
+APT-20080,Gynecology,28,1,Tuesday,3,Thursday,2,1,No-Show
+APT-20081,Ophthalmology,3,4,Friday,0,Monday,7,0,Attended
+APT-20082,Pediatrics,6,0,Monday,2,Wednesday,12,0,Attended
+APT-20083,General Medicine,17,0,Monday,3,Thursday,1,0,Attended
+APT-20084,Gynecology,2,0,Monday,0,Monday,12,1,No-Show
+APT-20085,Cardiology,1,4,Friday,0,Monday,7,0,Attended
+APT-20086,Ophthalmology,10,2,Wednesday,0,Monday,5,0,Attended
+APT-20087,Gynecology,11,1,Tuesday,2,Wednesday,8,1,No-Show
+APT-20088,Cardiology,16,3,Thursday,4,Friday,4,0,Attended
+APT-20089,Dermatology,13,3,Thursday,0,Monday,12,0,Attended
+APT-20090,Pediatrics,11,1,Tuesday,3,Thursday,10,0,Attended
+APT-20091,Orthopedics,4,3,Thursday,1,Tuesday,7,0,Attended
+APT-20092,Gynecology,10,3,Thursday,2,Wednesday,6,0,Attended
+APT-20093,Cardiology,11,3,Thursday,4,Friday,5,1,No-Show
+APT-20094,Ophthalmology,4,0,Monday,1,Tuesday,4,1,No-Show
+APT-20095,Pediatrics,34,4,Friday,2,Wednesday,7,0,Attended
+APT-20096,General Medicine,13,2,Wednesday,0,Monday,12,0,Attended
+APT-20097,Ophthalmology,2,1,Tuesday,0,Monday,5,1,No-Show
+APT-20098,Dermatology,16,1,Tuesday,1,Tuesday,5,0,Attended
+APT-20099,Neurology,19,0,Monday,0,Monday,1,0,Attended
+APT-20100,Gynecology,12,0,Monday,2,Wednesday,2,0,Attended
+APT-20101,General Medicine,6,3,Thursday,1,Tuesday,5,1,No-Show
+APT-20102,Cardiology,3,0,Monday,2,Wednesday,3,0,Attended
+APT-20103,Gynecology,8,1,Tuesday,0,Monday,2,1,No-Show
+APT-20104,Cardiology,11,2,Wednesday,1,Tuesday,4,0,Attended
+APT-20105,General Medicine,8,0,Monday,3,Thursday,4,0,Attended
+APT-20106,Cardiology,26,4,Friday,4,Friday,4,1,No-Show
+APT-20107,Ophthalmology,14,1,Tuesday,0,Monday,4,1,No-Show
+APT-20108,Pediatrics,3,1,Tuesday,4,Friday,3,1,No-Show
+APT-20109,Cardiology,2,1,Tuesday,2,Wednesday,12,0,Attended
+APT-20110,Dermatology,13,1,Tuesday,2,Wednesday,7,0,Attended
+APT-20111,Pediatrics,7,0,Monday,2,Wednesday,9,0,Attended
+APT-20112,Ophthalmology,15,3,Thursday,0,Monday,12,0,Attended
+APT-20113,Gynecology,13,4,Friday,0,Monday,5,1,No-Show
+APT-20114,Orthopedics,8,1,Tuesday,2,Wednesday,4,1,No-Show
+APT-20115,Gynecology,3,3,Thursday,1,Tuesday,11,1,No-Show
+APT-20116,Cardiology,1,3,Thursday,4,Friday,2,1,No-Show
+APT-20117,Cardiology,10,4,Friday,1,Tuesday,2,1,No-Show
+APT-20118,Dermatology,2,1,Tuesday,0,Monday,5,0,Attended
+APT-20119,Ophthalmology,3,1,Tuesday,3,Thursday,7,0,Attended
+APT-20120,Dermatology,10,1,Tuesday,1,Tuesday,10,0,Attended
+APT-20121,Neurology,9,3,Thursday,2,Wednesday,10,1,No-Show
+APT-20122,Ophthalmology,2,3,Thursday,3,Thursday,9,1,No-Show
+APT-20123,General Medicine,20,0,Monday,4,Friday,7,1,No-Show
+APT-20124,General Medicine,20,1,Tuesday,3,Thursday,5,1,No-Show
+APT-20125,General Medicine,13,4,Friday,3,Thursday,10,0,Attended
+APT-20126,Dermatology,13,3,Thursday,3,Thursday,10,0,Attended
+APT-20127,General Medicine,13,4,Friday,4,Friday,10,1,No-Show
+APT-20128,Ophthalmology,18,3,Thursday,1,Tuesday,6,1,No-Show
+APT-20129,General Medicine,15,1,Tuesday,0,Monday,11,1,No-Show
+APT-20130,Orthopedics,3,2,Wednesday,1,Tuesday,12,1,No-Show
+APT-20131,General Medicine,6,3,Thursday,0,Monday,3,0,Attended
+APT-20132,Cardiology,44,0,Monday,3,Thursday,5,1,No-Show
+APT-20133,Neurology,0,2,Wednesday,2,Wednesday,8,0,Attended
+APT-20134,Dermatology,5,3,Thursday,2,Wednesday,1,0,Attended
+APT-20135,Pediatrics,20,0,Monday,0,Monday,12,0,Attended
+APT-20136,Neurology,4,3,Thursday,3,Thursday,1,0,Attended
+APT-20137,Orthopedics,15,2,Wednesday,1,Tuesday,7,0,Attended
+APT-20138,Dermatology,9,4,Friday,3,Thursday,5,1,No-Show
+APT-20139,Ophthalmology,4,0,Monday,2,Wednesday,5,0,Attended
+APT-20140,Gynecology,10,1,Tuesday,1,Tuesday,1,0,Attended
+APT-20141,Dermatology,3,2,Wednesday,0,Monday,9,1,No-Show
+APT-20142,Cardiology,7,1,Tuesday,0,Monday,1,0,Attended
+APT-20143,Ophthalmology,13,3,Thursday,3,Thursday,5,0,Attended
+APT-20144,Neurology,17,3,Thursday,4,Friday,10,0,Attended
+APT-20145,Neurology,5,0,Monday,2,Wednesday,9,1,No-Show
+APT-20146,General Medicine,4,2,Wednesday,0,Monday,4,1,No-Show
+APT-20147,Ophthalmology,1,2,Wednesday,1,Tuesday,8,0,Attended
+APT-20148,Gynecology,18,1,Tuesday,3,Thursday,6,1,No-Show
+APT-20149,Cardiology,39,4,Friday,3,Thursday,11,1,No-Show
+APT-20150,General Medicine,20,3,Thursday,0,Monday,3,0,Attended
+APT-20151,General Medicine,23,3,Thursday,0,Monday,4,1,No-Show
+APT-20152,Gynecology,4,3,Thursday,3,Thursday,2,0,Attended
+APT-20153,Dermatology,12,2,Wednesday,1,Tuesday,1,0,Attended
+APT-20154,Neurology,16,4,Friday,1,Tuesday,8,1,No-Show
+APT-20155,General Medicine,2,3,Thursday,0,Monday,1,0,Attended
+APT-20156,Orthopedics,0,3,Thursday,2,Wednesday,11,0,Attended
+APT-20157,Orthopedics,1,4,Friday,4,Friday,1,0,Attended
+APT-20158,Neurology,7,1,Tuesday,4,Friday,4,0,Attended
+APT-20159,Orthopedics,5,3,Thursday,2,Wednesday,10,0,Attended
+APT-20160,Gynecology,12,0,Monday,2,Wednesday,12,0,Attended
+APT-20161,Dermatology,18,1,Tuesday,0,Monday,10,0,Attended
+APT-20162,Cardiology,7,1,Tuesday,2,Wednesday,6,0,Attended
+APT-20163,Pediatrics,9,4,Friday,1,Tuesday,9,0,Attended
+APT-20164,General Medicine,0,4,Friday,2,Wednesday,1,0,Attended
+APT-20165,Pediatrics,23,3,Thursday,1,Tuesday,7,1,No-Show
+APT-20166,Cardiology,15,3,Thursday,1,Tuesday,10,0,Attended
+APT-20167,Cardiology,9,2,Wednesday,0,Monday,11,0,Attended
+APT-20168,Gynecology,5,4,Friday,1,Tuesday,5,1,No-Show
+APT-20169,Dermatology,10,2,Wednesday,0,Monday,12,0,Attended
+APT-20170,Orthopedics,4,1,Tuesday,0,Monday,8,1,No-Show
+APT-20171,Orthopedics,6,0,Monday,4,Friday,7,1,No-Show
+APT-20172,Gynecology,12,3,Thursday,1,Tuesday,4,0,Attended
+APT-20173,Cardiology,14,3,Thursday,2,Wednesday,4,0,Attended
+APT-20174,Dermatology,14,1,Tuesday,4,Friday,6,1,No-Show
+APT-20175,Dermatology,4,0,Monday,5,Saturday,6,0,Attended
+APT-20176,Neurology,0,3,Thursday,2,Wednesday,9,0,Attended
+APT-20177,Ophthalmology,2,0,Monday,3,Thursday,12,1,No-Show
+APT-20178,General Medicine,28,3,Thursday,1,Tuesday,5,0,Attended
+APT-20179,Gynecology,5,4,Friday,1,Tuesday,8,0,Attended
+APT-20180,Ophthalmology,8,1,Tuesday,1,Tuesday,5,0,Attended
+APT-20181,Gynecology,18,1,Tuesday,3,Thursday,2,0,Attended
+APT-20182,Orthopedics,6,3,Thursday,3,Thursday,6,0,Attended
+APT-20183,Cardiology,17,3,Thursday,1,Tuesday,9,1,No-Show
+APT-20184,Gynecology,6,2,Wednesday,0,Monday,3,1,No-Show
+APT-20185,Gynecology,4,4,Friday,2,Wednesday,1,0,Attended
+APT-20186,Neurology,35,0,Monday,0,Monday,1,0,Attended
+APT-20187,Pediatrics,20,2,Wednesday,2,Wednesday,3,1,No-Show
+APT-20188,Orthopedics,22,3,Thursday,3,Thursday,10,0,Attended
+APT-20189,General Medicine,2,4,Friday,3,Thursday,5,0,Attended
+APT-20190,Dermatology,4,0,Monday,3,Thursday,3,1,No-Show
+APT-20191,Cardiology,8,3,Thursday,4,Friday,9,1,No-Show
+APT-20192,Orthopedics,6,2,Wednesday,2,Wednesday,8,1,No-Show
+APT-20193,Pediatrics,17,1,Tuesday,3,Thursday,3,0,Attended
+APT-20194,Gynecology,14,0,Monday,2,Wednesday,9,1,No-Show
+APT-20195,General Medicine,25,4,Friday,0,Monday,6,1,No-Show
+APT-20196,Gynecology,5,0,Monday,0,Monday,7,0,Attended
+APT-20197,General Medicine,10,1,Tuesday,1,Tuesday,4,0,Attended
+APT-20198,Neurology,21,1,Tuesday,1,Tuesday,4,1,No-Show
+APT-20199,Gynecology,5,4,Friday,2,Wednesday,12,0,Attended
+APT-20200,Orthopedics,4,3,Thursday,4,Friday,2,0,Attended
+APT-20201,Pediatrics,25,3,Thursday,0,Monday,5,0,Attended
+APT-20202,General Medicine,28,1,Tuesday,0,Monday,8,0,Attended
+APT-20203,Cardiology,6,2,Wednesday,4,Friday,7,0,Attended
+APT-20204,General Medicine,8,2,Wednesday,0,Monday,7,0,Attended
+APT-20205,Pediatrics,23,3,Thursday,2,Wednesday,6,1,No-Show
+APT-20206,Dermatology,16,4,Friday,2,Wednesday,3,1,No-Show
+APT-20207,Dermatology,1,0,Monday,2,Wednesday,5,1,No-Show
+APT-20208,Neurology,3,3,Thursday,0,Monday,1,0,Attended
+APT-20209,Orthopedics,9,0,Monday,0,Monday,7,1,No-Show
+APT-20210,Pediatrics,19,2,Wednesday,0,Monday,9,1,No-Show
+APT-20211,Neurology,13,1,Tuesday,2,Wednesday,1,0,Attended
+APT-20212,Ophthalmology,9,1,Tuesday,2,Wednesday,2,1,No-Show
+APT-20213,General Medicine,5,1,Tuesday,0,Monday,3,1,No-Show
+APT-20214,Ophthalmology,34,2,Wednesday,2,Wednesday,3,1,No-Show
+APT-20215,General Medicine,7,1,Tuesday,3,Thursday,8,0,Attended
+APT-20216,Dermatology,19,3,Thursday,0,Monday,7,0,Attended
+APT-20217,Neurology,7,1,Tuesday,2,Wednesday,6,0,Attended
+APT-20218,Dermatology,1,0,Monday,3,Thursday,10,0,Attended
+APT-20219,Cardiology,12,3,Thursday,1,Tuesday,10,0,Attended
+APT-20220,Ophthalmology,16,1,Tuesday,1,Tuesday,11,0,Attended
+APT-20221,Ophthalmology,26,1,Tuesday,2,Wednesday,4,0,Attended
+APT-20222,Dermatology,8,3,Thursday,4,Friday,9,0,Attended
+APT-20223,Cardiology,6,1,Tuesday,3,Thursday,1,0,Attended
+APT-20224,General Medicine,11,0,Monday,2,Wednesday,11,1,No-Show
+APT-20225,Neurology,2,1,Tuesday,3,Thursday,2,1,No-Show
+APT-20226,Cardiology,11,4,Friday,1,Tuesday,4,1,No-Show
+APT-20227,Neurology,11,2,Wednesday,2,Wednesday,3,0,Attended
+APT-20228,Ophthalmology,7,3,Thursday,2,Wednesday,1,0,Attended
+APT-20229,Neurology,8,2,Wednesday,0,Monday,5,0,Attended
+APT-20230,Ophthalmology,27,0,Monday,3,Thursday,7,1,No-Show
+APT-20231,Cardiology,11,1,Tuesday,2,Wednesday,2,0,Attended
+APT-20232,Ophthalmology,6,3,Thursday,1,Tuesday,5,0,Attended
+APT-20233,Gynecology,1,0,Monday,4,Friday,6,0,Attended
+APT-20234,Orthopedics,13,1,Tuesday,0,Monday,11,0,Attended
+APT-20235,Ophthalmology,3,1,Tuesday,1,Tuesday,7,0,Attended
+APT-20236,Dermatology,6,1,Tuesday,0,Monday,1,0,Attended
+APT-20237,Cardiology,9,4,Friday,3,Thursday,7,0,Attended
+APT-20238,Gynecology,28,0,Monday,3,Thursday,4,0,Attended
+APT-20239,General Medicine,19,2,Wednesday,1,Tuesday,8,1,No-Show
+APT-20240,Neurology,10,0,Monday,3,Thursday,4,1,No-Show
+APT-20241,Gynecology,27,4,Friday,1,Tuesday,6,1,No-Show
+APT-20242,Pediatrics,17,0,Monday,3,Thursday,9,1,No-Show
+APT-20243,Gynecology,0,1,Tuesday,1,Tuesday,5,0,Attended
+APT-20244,Cardiology,26,3,Thursday,1,Tuesday,12,1,No-Show
+APT-20245,Gynecology,10,3,Thursday,4,Friday,4,0,Attended
+APT-20246,Gynecology,0,1,Tuesday,1,Tuesday,8,0,Attended
+APT-20247,Dermatology,19,1,Tuesday,0,Monday,9,1,No-Show
+APT-20248,Ophthalmology,11,1,Tuesday,2,Wednesday,4,0,Attended
+APT-20249,Neurology,8,1,Tuesday,4,Friday,3,0,Attended
+APT-20250,Orthopedics,16,0,Monday,1,Tuesday,8,1,No-Show
+APT-20251,General Medicine,8,2,Wednesday,0,Monday,5,1,No-Show
+APT-20252,Orthopedics,12,1,Tuesday,1,Tuesday,2,0,Attended
+APT-20253,Gynecology,7,1,Tuesday,2,Wednesday,10,1,No-Show
+APT-20254,Pediatrics,8,3,Thursday,0,Monday,9,0,Attended
+APT-20255,Cardiology,2,4,Friday,2,Wednesday,3,0,Attended
+APT-20256,Neurology,13,2,Wednesday,5,Saturday,12,0,Attended
+APT-20257,Cardiology,38,0,Monday,1,Tuesday,2,0,Attended
+APT-20258,Dermatology,6,0,Monday,1,Tuesday,1,0,Attended
+APT-20259,Cardiology,3,4,Friday,1,Tuesday,8,1,No-Show
+APT-20260,General Medicine,4,1,Tuesday,0,Monday,11,0,Attended
+APT-20261,Pediatrics,1,0,Monday,4,Friday,3,0,Attended
+APT-20262,Orthopedics,7,2,Wednesday,1,Tuesday,7,0,Attended
+APT-20263,Gynecology,7,2,Wednesday,1,Tuesday,1,0,Attended
+APT-20264,Gynecology,9,2,Wednesday,2,Wednesday,1,0,Attended
+APT-20265,Pediatrics,17,1,Tuesday,1,Tuesday,12,0,Attended
+APT-20266,Neurology,4,0,Monday,2,Wednesday,9,0,Attended
+APT-20267,Cardiology,5,4,Friday,0,Monday,12,0,Attended
+APT-20268,Neurology,2,1,Tuesday,3,Thursday,8,0,Attended
+APT-20269,Orthopedics,4,3,Thursday,4,Friday,12,1,No-Show
+APT-20270,Neurology,0,3,Thursday,2,Wednesday,3,0,Attended
+APT-20271,Dermatology,17,2,Wednesday,4,Friday,6,0,Attended
+APT-20272,Pediatrics,2,1,Tuesday,0,Monday,11,0,Attended
+APT-20273,Orthopedics,3,1,Tuesday,2,Wednesday,3,0,Attended
+APT-20274,Orthopedics,9,2,Wednesday,2,Wednesday,12,0,Attended
+APT-20275,Ophthalmology,3,4,Friday,2,Wednesday,4,1,No-Show
+APT-20276,Orthopedics,3,4,Friday,1,Tuesday,1,0,Attended
+APT-20277,Ophthalmology,2,0,Monday,1,Tuesday,5,0,Attended
+APT-20278,General Medicine,4,0,Monday,0,Monday,1,1,No-Show
+APT-20279,Gynecology,10,4,Friday,1,Tuesday,1,1,No-Show
+APT-20280,Ophthalmology,18,3,Thursday,0,Monday,10,0,Attended
+APT-20281,Pediatrics,3,4,Friday,3,Thursday,11,1,No-Show
+APT-20282,Neurology,8,0,Monday,0,Monday,11,1,No-Show
+APT-20283,Ophthalmology,5,2,Wednesday,0,Monday,7,1,No-Show
+APT-20284,Orthopedics,28,3,Thursday,2,Wednesday,12,1,No-Show
+APT-20285,Pediatrics,25,3,Thursday,2,Wednesday,6,1,No-Show
+APT-20286,Ophthalmology,1,1,Tuesday,4,Friday,2,0,Attended
+APT-20287,Ophthalmology,8,0,Monday,2,Wednesday,11,0,Attended
+APT-20288,Orthopedics,9,2,Wednesday,1,Tuesday,12,1,No-Show
+APT-20289,Dermatology,5,1,Tuesday,3,Thursday,2,1,No-Show
+APT-20290,Dermatology,4,2,Wednesday,2,Wednesday,11,0,Attended
+APT-20291,Ophthalmology,3,4,Friday,0,Monday,7,1,No-Show
+APT-20292,Dermatology,5,1,Tuesday,2,Wednesday,1,0,Attended
+APT-20293,Cardiology,15,3,Thursday,4,Friday,2,0,Attended
+APT-20294,Orthopedics,12,0,Monday,1,Tuesday,12,1,No-Show
+APT-20295,Cardiology,8,3,Thursday,1,Tuesday,8,1,No-Show
+APT-20296,Pediatrics,4,4,Friday,0,Monday,6,1,No-Show
+APT-20297,Cardiology,5,0,Monday,0,Monday,2,0,Attended
+APT-20298,Pediatrics,37,0,Monday,1,Tuesday,7,0,Attended
+APT-20299,Ophthalmology,29,1,Tuesday,2,Wednesday,4,1,No-Show
+APT-20300,Pediatrics,4,0,Monday,0,Monday,2,0,Attended
+APT-20301,Pediatrics,2,3,Thursday,4,Friday,12,1,No-Show
+APT-20302,Neurology,5,4,Friday,3,Thursday,6,0,Attended
+APT-20303,Cardiology,6,1,Tuesday,2,Wednesday,11,0,Attended
+APT-20304,Neurology,2,1,Tuesday,3,Thursday,9,0,Attended
+APT-20305,Ophthalmology,11,1,Tuesday,0,Monday,11,0,Attended
+APT-20306,Orthopedics,7,3,Thursday,2,Wednesday,9,0,Attended
+APT-20307,Cardiology,5,0,Monday,2,Wednesday,8,0,Attended
+APT-20308,Orthopedics,4,2,Wednesday,3,Thursday,3,0,Attended
+APT-20309,Orthopedics,16,2,Wednesday,3,Thursday,3,0,Attended
+APT-20310,Pediatrics,4,2,Wednesday,1,Tuesday,2,1,No-Show
+APT-20311,Gynecology,46,1,Tuesday,4,Friday,5,1,No-Show
+APT-20312,Cardiology,10,3,Thursday,0,Monday,12,0,Attended
+APT-20313,Orthopedics,9,0,Monday,4,Friday,4,0,Attended
+APT-20314,Gynecology,13,0,Monday,4,Friday,7,0,Attended
+APT-20315,Dermatology,28,4,Friday,0,Monday,4,0,Attended
+APT-20316,Orthopedics,4,3,Thursday,3,Thursday,9,0,Attended
+APT-20317,Dermatology,14,0,Monday,0,Monday,12,0,Attended
+APT-20318,Cardiology,13,1,Tuesday,1,Tuesday,12,0,Attended
+APT-20319,Ophthalmology,20,0,Monday,2,Wednesday,2,0,Attended
+APT-20320,Neurology,6,1,Tuesday,2,Wednesday,11,0,Attended
+APT-20321,Cardiology,18,1,Tuesday,4,Friday,6,1,No-Show
+APT-20322,Neurology,4,0,Monday,3,Thursday,7,0,Attended
+APT-20323,Neurology,1,2,Wednesday,2,Wednesday,4,0,Attended
+APT-20324,Cardiology,8,3,Thursday,3,Thursday,6,0,Attended
+APT-20325,Orthopedics,18,2,Wednesday,4,Friday,7,1,No-Show
+APT-20326,General Medicine,9,3,Thursday,0,Monday,4,1,No-Show
+APT-20327,Orthopedics,10,0,Monday,4,Friday,8,0,Attended
+APT-20328,Orthopedics,14,4,Friday,0,Monday,9,0,Attended
+APT-20329,Ophthalmology,13,3,Thursday,3,Thursday,1,1,No-Show
+APT-20330,Pediatrics,23,3,Thursday,1,Tuesday,7,0,Attended
+APT-20331,Pediatrics,5,3,Thursday,0,Monday,9,0,Attended
+APT-20332,Orthopedics,12,4,Friday,1,Tuesday,12,0,Attended
+APT-20333,Dermatology,27,2,Wednesday,2,Wednesday,10,1,No-Show
+APT-20334,Ophthalmology,12,0,Monday,1,Tuesday,5,0,Attended
+APT-20335,Neurology,23,2,Wednesday,0,Monday,12,0,Attended
+APT-20336,Gynecology,5,3,Thursday,2,Wednesday,2,1,No-Show
+APT-20337,Pediatrics,19,3,Thursday,4,Friday,10,0,Attended
+APT-20338,Orthopedics,19,2,Wednesday,1,Tuesday,6,0,Attended
+APT-20339,Ophthalmology,1,0,Monday,0,Monday,12,0,Attended
+APT-20340,General Medicine,11,1,Tuesday,1,Tuesday,12,0,Attended
+APT-20341,Dermatology,10,4,Friday,0,Monday,7,1,No-Show
+APT-20342,Cardiology,17,2,Wednesday,3,Thursday,2,1,No-Show
+APT-20343,Orthopedics,10,2,Wednesday,3,Thursday,2,0,Attended
+APT-20344,Ophthalmology,52,1,Tuesday,2,Wednesday,10,0,Attended
+APT-20345,Orthopedics,32,1,Tuesday,1,Tuesday,12,0,Attended
+APT-20346,Gynecology,14,4,Friday,3,Thursday,10,0,Attended
+APT-20347,Neurology,10,3,Thursday,2,Wednesday,1,1,No-Show
+APT-20348,Dermatology,2,3,Thursday,3,Thursday,4,1,No-Show
+APT-20349,Pediatrics,10,2,Wednesday,2,Wednesday,7,0,Attended
+APT-20350,Pediatrics,9,2,Wednesday,3,Thursday,9,1,No-Show
+APT-20351,Pediatrics,49,1,Tuesday,2,Wednesday,3,1,No-Show
+APT-20352,Gynecology,13,3,Thursday,1,Tuesday,12,0,Attended
+APT-20353,Cardiology,20,1,Tuesday,4,Friday,11,0,Attended
+APT-20354,Ophthalmology,4,2,Wednesday,2,Wednesday,7,0,Attended
+APT-20355,Dermatology,17,2,Wednesday,2,Wednesday,7,0,Attended
+APT-20356,Dermatology,0,4,Friday,0,Monday,7,0,Attended
+APT-20357,Pediatrics,23,0,Monday,2,Wednesday,2,1,No-Show
+APT-20358,Pediatrics,3,3,Thursday,2,Wednesday,6,1,No-Show
+APT-20359,Neurology,2,1,Tuesday,0,Monday,2,0,Attended
+APT-20360,Gynecology,7,2,Wednesday,0,Monday,6,0,Attended
+APT-20361,General Medicine,17,0,Monday,2,Wednesday,10,1,No-Show
+APT-20362,General Medicine,7,1,Tuesday,3,Thursday,3,0,Attended
+APT-20363,Orthopedics,2,2,Wednesday,2,Wednesday,2,0,Attended
+APT-20364,Orthopedics,13,0,Monday,0,Monday,12,0,Attended
+APT-20365,Dermatology,7,2,Wednesday,3,Thursday,6,1,No-Show
+APT-20366,Dermatology,4,4,Friday,0,Monday,2,0,Attended
+APT-20367,Cardiology,10,0,Monday,1,Tuesday,5,1,No-Show
+APT-20368,Cardiology,7,3,Thursday,0,Monday,2,0,Attended
+APT-20369,General Medicine,10,1,Tuesday,0,Monday,3,0,Attended
+APT-20370,Gynecology,50,3,Thursday,0,Monday,3,1,No-Show
+APT-20371,Orthopedics,2,1,Tuesday,1,Tuesday,6,0,Attended
+APT-20372,General Medicine,25,0,Monday,0,Monday,6,1,No-Show
+APT-20373,Gynecology,2,0,Monday,1,Tuesday,10,0,Attended
+APT-20374,General Medicine,10,0,Monday,2,Wednesday,3,0,Attended
+APT-20375,Orthopedics,7,0,Monday,2,Wednesday,3,1,No-Show
+APT-20376,Ophthalmology,13,3,Thursday,1,Tuesday,12,0,Attended
+APT-20377,Cardiology,6,4,Friday,3,Thursday,1,0,Attended
+APT-20378,Neurology,8,3,Thursday,0,Monday,7,0,Attended
+APT-20379,Neurology,8,3,Thursday,2,Wednesday,8,0,Attended
+APT-20380,Neurology,8,0,Monday,0,Monday,2,0,Attended
+APT-20381,Orthopedics,9,1,Tuesday,0,Monday,4,0,Attended
+APT-20382,Pediatrics,7,1,Tuesday,2,Wednesday,10,0,Attended
+APT-20383,Pediatrics,6,1,Tuesday,2,Wednesday,7,0,Attended
+APT-20384,Pediatrics,7,2,Wednesday,4,Friday,8,1,No-Show
+APT-20385,Dermatology,10,2,Wednesday,2,Wednesday,1,1,No-Show
+APT-20386,Cardiology,10,1,Tuesday,4,Friday,4,0,Attended
+APT-20387,Cardiology,4,1,Tuesday,0,Monday,6,0,Attended
+APT-20388,Ophthalmology,3,3,Thursday,0,Monday,3,0,Attended
+APT-20389,Ophthalmology,0,3,Thursday,0,Monday,5,0,Attended
+APT-20390,Dermatology,32,1,Tuesday,0,Monday,10,1,No-Show
+APT-20391,General Medicine,2,4,Friday,2,Wednesday,9,0,Attended
+APT-20392,Gynecology,3,4,Friday,2,Wednesday,11,1,No-Show
+APT-20393,Ophthalmology,16,1,Tuesday,0,Monday,3,1,No-Show
+APT-20394,Neurology,1,1,Tuesday,4,Friday,5,0,Attended
+APT-20395,Pediatrics,5,2,Wednesday,4,Friday,8,0,Attended
+APT-20396,Neurology,19,4,Friday,1,Tuesday,6,0,Attended
+APT-20397,Pediatrics,8,4,Friday,0,Monday,4,1,No-Show
+APT-20398,Neurology,40,0,Monday,0,Monday,8,1,No-Show
+APT-20399,General Medicine,15,1,Tuesday,0,Monday,11,0,Attended
+APT-20400,Gynecology,1,2,Wednesday,0,Monday,3,0,Attended
+APT-20401,Neurology,9,2,Wednesday,2,Wednesday,3,1,No-Show
+APT-20402,Neurology,1,0,Monday,1,Tuesday,4,0,Attended
+APT-20403,Orthopedics,14,4,Friday,1,Tuesday,9,1,No-Show
+APT-20404,Gynecology,5,3,Thursday,4,Friday,5,0,Attended
+APT-20405,Neurology,13,3,Thursday,3,Thursday,8,0,Attended
+APT-20406,Orthopedics,29,4,Friday,4,Friday,6,1,No-Show
+APT-20407,Cardiology,28,3,Thursday,0,Monday,3,0,Attended
+APT-20408,Gynecology,7,1,Tuesday,1,Tuesday,8,1,No-Show
+APT-20409,Dermatology,17,2,Wednesday,2,Wednesday,12,0,Attended
+APT-20410,Gynecology,6,0,Monday,0,Monday,9,0,Attended
+APT-20411,Gynecology,10,3,Thursday,0,Monday,8,0,Attended
+APT-20412,Neurology,1,0,Monday,3,Thursday,4,0,Attended
+APT-20413,Cardiology,3,3,Thursday,2,Wednesday,11,0,Attended
+APT-20414,Gynecology,14,1,Tuesday,1,Tuesday,6,1,No-Show
+APT-20415,Ophthalmology,0,0,Monday,2,Wednesday,1,0,Attended
+APT-20416,Ophthalmology,9,0,Monday,1,Tuesday,4,0,Attended
+APT-20417,Orthopedics,10,0,Monday,0,Monday,8,0,Attended
+APT-20418,Neurology,14,3,Thursday,1,Tuesday,1,0,Attended
+APT-20419,Neurology,1,3,Thursday,0,Monday,3,0,Attended
+APT-20420,Gynecology,0,2,Wednesday,0,Monday,1,0,Attended
+APT-20421,General Medicine,19,0,Monday,4,Friday,9,0,Attended
+APT-20422,Cardiology,10,0,Monday,2,Wednesday,2,1,No-Show
+APT-20423,Pediatrics,6,0,Monday,3,Thursday,9,0,Attended
+APT-20424,Pediatrics,1,0,Monday,1,Tuesday,4,1,No-Show
+APT-20425,General Medicine,5,4,Friday,1,Tuesday,2,1,No-Show
+APT-20426,Orthopedics,2,1,Tuesday,0,Monday,4,1,No-Show
+APT-20427,Pediatrics,18,1,Tuesday,0,Monday,12,0,Attended
+APT-20428,Gynecology,1,0,Monday,0,Monday,11,0,Attended
+APT-20429,Pediatrics,7,1,Tuesday,3,Thursday,11,1,No-Show
+APT-20430,Ophthalmology,17,2,Wednesday,3,Thursday,10,1,No-Show
+APT-20431,Ophthalmology,14,2,Wednesday,2,Wednesday,6,0,Attended
+APT-20432,Dermatology,5,1,Tuesday,2,Wednesday,11,1,No-Show
+APT-20433,Cardiology,14,0,Monday,4,Friday,7,0,Attended
+APT-20434,Orthopedics,17,1,Tuesday,0,Monday,3,1,No-Show
+APT-20435,Neurology,9,1,Tuesday,1,Tuesday,3,0,Attended
+APT-20436,Cardiology,12,0,Monday,1,Tuesday,12,1,No-Show
+APT-20437,Orthopedics,7,4,Friday,3,Thursday,10,0,Attended
+APT-20438,Pediatrics,21,2,Wednesday,5,Saturday,12,0,Attended
+APT-20439,Dermatology,8,2,Wednesday,1,Tuesday,8,0,Attended
+APT-20440,Cardiology,1,1,Tuesday,4,Friday,5,1,No-Show
+APT-20441,Pediatrics,13,1,Tuesday,3,Thursday,4,0,Attended
+APT-20442,Orthopedics,2,2,Wednesday,0,Monday,7,0,Attended
+APT-20443,Cardiology,23,3,Thursday,1,Tuesday,7,1,No-Show
+APT-20444,Neurology,12,3,Thursday,1,Tuesday,9,1,No-Show
+APT-20445,Cardiology,0,0,Monday,4,Friday,9,0,Attended
+APT-20446,Pediatrics,17,2,Wednesday,0,Monday,5,1,No-Show
+APT-20447,Gynecology,11,1,Tuesday,3,Thursday,12,0,Attended
+APT-20448,Gynecology,15,4,Friday,1,Tuesday,8,1,No-Show
+APT-20449,Cardiology,9,2,Wednesday,3,Thursday,10,0,Attended
+APT-20450,Neurology,22,2,Wednesday,1,Tuesday,1,0,Attended
+APT-20451,Dermatology,4,0,Monday,2,Wednesday,9,0,Attended
+APT-20452,Dermatology,18,2,Wednesday,3,Thursday,8,1,No-Show
+APT-20453,Gynecology,11,0,Monday,3,Thursday,6,0,Attended
+APT-20454,Pediatrics,0,1,Tuesday,4,Friday,3,1,No-Show
+APT-20455,Orthopedics,0,0,Monday,0,Monday,3,0,Attended
+APT-20456,Pediatrics,6,3,Thursday,3,Thursday,8,0,Attended
+APT-20457,Dermatology,3,0,Monday,0,Monday,5,1,No-Show
+APT-20458,General Medicine,0,1,Tuesday,1,Tuesday,10,0,Attended
+APT-20459,General Medicine,2,4,Friday,2,Wednesday,11,1,No-Show
+APT-20460,Cardiology,7,0,Monday,1,Tuesday,7,0,Attended
+APT-20461,Neurology,3,2,Wednesday,2,Wednesday,5,0,Attended
+APT-20462,Gynecology,43,1,Tuesday,5,Saturday,8,0,Attended
+APT-20463,Ophthalmology,4,0,Monday,0,Monday,10,1,No-Show
+APT-20464,Ophthalmology,22,3,Thursday,3,Thursday,10,1,No-Show
+APT-20465,Ophthalmology,29,0,Monday,1,Tuesday,4,0,Attended
+APT-20466,Cardiology,5,2,Wednesday,0,Monday,2,1,No-Show
+APT-20467,General Medicine,4,2,Wednesday,0,Monday,3,0,Attended
+APT-20468,Dermatology,5,2,Wednesday,4,Friday,8,1,No-Show
+APT-20469,Cardiology,7,3,Thursday,4,Friday,11,0,Attended
+APT-20470,Ophthalmology,6,1,Tuesday,4,Friday,7,0,Attended
+APT-20471,Ophthalmology,2,0,Monday,5,Saturday,2,0,Attended
+APT-20472,Gynecology,11,3,Thursday,0,Monday,6,0,Attended
+APT-20473,Pediatrics,6,2,Wednesday,1,Tuesday,9,0,Attended
+APT-20474,Ophthalmology,45,3,Thursday,3,Thursday,4,1,No-Show
+APT-20475,Neurology,18,3,Thursday,2,Wednesday,9,1,No-Show
+APT-20476,Ophthalmology,6,4,Friday,1,Tuesday,2,1,No-Show
+APT-20477,Pediatrics,14,2,Wednesday,1,Tuesday,2,0,Attended
+APT-20478,Ophthalmology,13,1,Tuesday,2,Wednesday,9,0,Attended
+APT-20479,Neurology,20,3,Thursday,2,Wednesday,12,1,No-Show
+APT-20480,Dermatology,0,2,Wednesday,0,Monday,7,0,Attended
+APT-20481,Cardiology,2,0,Monday,2,Wednesday,7,0,Attended
+APT-20482,Neurology,3,4,Friday,2,Wednesday,1,1,No-Show
+APT-20483,Pediatrics,8,4,Friday,2,Wednesday,11,0,Attended
+APT-20484,Cardiology,3,2,Wednesday,0,Monday,6,0,Attended
+APT-20485,Cardiology,5,0,Monday,3,Thursday,7,1,No-Show
+APT-20486,Pediatrics,20,1,Tuesday,0,Monday,11,1,No-Show
+APT-20487,Gynecology,14,3,Thursday,1,Tuesday,6,0,Attended
+APT-20488,General Medicine,6,4,Friday,3,Thursday,6,1,No-Show
+APT-20489,Ophthalmology,17,0,Monday,2,Wednesday,2,0,Attended
+APT-20490,Neurology,13,0,Monday,1,Tuesday,6,1,No-Show
+APT-20491,Pediatrics,25,4,Friday,3,Thursday,4,0,Attended
+APT-20492,Dermatology,15,1,Tuesday,2,Wednesday,9,0,Attended
+APT-20493,Orthopedics,7,2,Wednesday,3,Thursday,12,0,Attended
+APT-20494,Pediatrics,9,4,Friday,3,Thursday,1,1,No-Show
+APT-20495,Ophthalmology,12,0,Monday,2,Wednesday,8,1,No-Show
+APT-20496,Ophthalmology,5,2,Wednesday,2,Wednesday,5,0,Attended
+APT-20497,Cardiology,10,0,Monday,0,Monday,1,0,Attended
+APT-20498,Cardiology,9,1,Tuesday,1,Tuesday,4,1,No-Show
+APT-20499,Pediatrics,15,3,Thursday,1,Tuesday,1,1,No-Show
+APT-20500,Orthopedics,40,1,Tuesday,2,Wednesday,6,1,No-Show
+APT-20501,Gynecology,10,5,Saturday,2,Wednesday,2,0,Attended
+APT-20502,Pediatrics,28,2,Wednesday,1,Tuesday,5,1,No-Show
+APT-20503,Orthopedics,14,1,Tuesday,0,Monday,7,1,No-Show
+APT-20504,Gynecology,10,1,Tuesday,2,Wednesday,2,0,Attended
+APT-20505,Orthopedics,5,1,Tuesday,1,Tuesday,6,0,Attended
+APT-20506,Ophthalmology,10,1,Tuesday,3,Thursday,6,0,Attended
+APT-20507,Ophthalmology,9,0,Monday,0,Monday,5,0,Attended
+APT-20508,Ophthalmology,4,1,Tuesday,2,Wednesday,5,1,No-Show
+APT-20509,Dermatology,4,2,Wednesday,4,Friday,3,0,Attended
+APT-20510,Ophthalmology,12,3,Thursday,0,Monday,10,1,No-Show
+APT-20511,Neurology,28,3,Thursday,2,Wednesday,10,0,Attended
+APT-20512,Cardiology,8,3,Thursday,0,Monday,11,0,Attended
+APT-20513,Cardiology,1,0,Monday,2,Wednesday,12,1,No-Show
+APT-20514,Orthopedics,2,0,Monday,2,Wednesday,2,0,Attended
+APT-20515,Cardiology,15,3,Thursday,1,Tuesday,7,1,No-Show
+APT-20516,General Medicine,1,2,Wednesday,2,Wednesday,1,0,Attended
+APT-20517,Gynecology,17,0,Monday,4,Friday,6,0,Attended
+APT-20518,Orthopedics,15,3,Thursday,0,Monday,6,1,No-Show
+APT-20519,Cardiology,7,3,Thursday,0,Monday,3,1,No-Show
+APT-20520,General Medicine,4,2,Wednesday,4,Friday,2,0,Attended
+APT-20521,Gynecology,6,0,Monday,2,Wednesday,12,0,Attended
+APT-20522,Dermatology,11,3,Thursday,4,Friday,2,0,Attended
+APT-20523,Cardiology,2,2,Wednesday,2,Wednesday,9,0,Attended
+APT-20524,General Medicine,26,3,Thursday,3,Thursday,11,0,Attended
+APT-20525,Pediatrics,11,3,Thursday,1,Tuesday,5,1,No-Show
+APT-20526,Neurology,12,3,Thursday,3,Thursday,7,1,No-Show
+APT-20527,Pediatrics,15,2,Wednesday,4,Friday,12,0,Attended
+APT-20528,General Medicine,24,0,Monday,2,Wednesday,5,1,No-Show
+APT-20529,Orthopedics,10,3,Thursday,0,Monday,7,0,Attended
+APT-20530,Ophthalmology,15,2,Wednesday,1,Tuesday,4,1,No-Show
+APT-20531,Ophthalmology,4,3,Thursday,0,Monday,8,0,Attended
+APT-20532,Ophthalmology,32,0,Monday,1,Tuesday,11,1,No-Show
+APT-20533,Gynecology,9,0,Monday,1,Tuesday,10,0,Attended
+APT-20534,Orthopedics,4,4,Friday,2,Wednesday,11,1,No-Show
+APT-20535,Gynecology,5,3,Thursday,2,Wednesday,10,0,Attended
+APT-20536,Cardiology,0,4,Friday,1,Tuesday,7,0,Attended
+APT-20537,Ophthalmology,5,3,Thursday,2,Wednesday,10,0,Attended
+APT-20538,Pediatrics,0,2,Wednesday,0,Monday,5,0,Attended
+APT-20539,Orthopedics,16,3,Thursday,0,Monday,11,1,No-Show
+APT-20540,Orthopedics,12,4,Friday,0,Monday,6,0,Attended
+APT-20541,Ophthalmology,3,2,Wednesday,2,Wednesday,5,1,No-Show
+APT-20542,Pediatrics,8,2,Wednesday,0,Monday,7,0,Attended
+APT-20543,Dermatology,8,0,Monday,1,Tuesday,12,1,No-Show
+APT-20544,Orthopedics,2,2,Wednesday,1,Tuesday,2,0,Attended
+APT-20545,Ophthalmology,7,3,Thursday,3,Thursday,5,0,Attended
+APT-20546,Neurology,8,1,Tuesday,0,Monday,10,0,Attended
+APT-20547,General Medicine,6,0,Monday,2,Wednesday,3,0,Attended
+APT-20548,Gynecology,4,1,Tuesday,3,Thursday,9,0,Attended
+APT-20549,Cardiology,2,1,Tuesday,3,Thursday,6,1,No-Show
+APT-20550,Orthopedics,6,0,Monday,4,Friday,10,0,Attended
+APT-20551,Neurology,4,1,Tuesday,0,Monday,3,1,No-Show
+APT-20552,Neurology,14,4,Friday,0,Monday,7,0,Attended
+APT-20553,Orthopedics,25,2,Wednesday,4,Friday,4,0,Attended
+APT-20554,Dermatology,18,0,Monday,1,Tuesday,3,0,Attended
+APT-20555,General Medicine,9,0,Monday,2,Wednesday,8,0,Attended
+APT-20556,Cardiology,4,3,Thursday,3,Thursday,4,0,Attended
+APT-20557,Orthopedics,18,1,Tuesday,3,Thursday,11,0,Attended
+APT-20558,Gynecology,14,3,Thursday,4,Friday,1,1,No-Show
+APT-20559,Cardiology,24,3,Thursday,5,Saturday,6,0,Attended
+APT-20560,Pediatrics,10,3,Thursday,3,Thursday,10,0,Attended
+APT-20561,Neurology,31,1,Tuesday,1,Tuesday,11,0,Attended
+APT-20562,Neurology,10,3,Thursday,4,Friday,11,0,Attended
+APT-20563,Orthopedics,4,1,Tuesday,0,Monday,1,1,No-Show
+APT-20564,Orthopedics,5,4,Friday,0,Monday,5,1,No-Show
+APT-20565,Gynecology,13,2,Wednesday,4,Friday,7,0,Attended
+APT-20566,Pediatrics,4,1,Tuesday,1,Tuesday,6,1,No-Show
+APT-20567,Dermatology,31,1,Tuesday,0,Monday,2,1,No-Show
+APT-20568,Orthopedics,12,0,Monday,0,Monday,11,0,Attended
+APT-20569,Neurology,9,3,Thursday,4,Friday,4,0,Attended
+APT-20570,Cardiology,9,0,Monday,2,Wednesday,11,0,Attended
+APT-20571,General Medicine,6,2,Wednesday,3,Thursday,2,1,No-Show
+APT-20572,Ophthalmology,0,1,Tuesday,0,Monday,11,0,Attended
+APT-20573,Cardiology,5,3,Thursday,3,Thursday,1,1,No-Show
+APT-20574,Dermatology,28,3,Thursday,3,Thursday,3,0,Attended
+APT-20575,General Medicine,10,3,Thursday,1,Tuesday,3,1,No-Show
+APT-20576,Cardiology,20,3,Thursday,1,Tuesday,12,0,Attended
+APT-20577,Cardiology,20,0,Monday,0,Monday,7,0,Attended
+APT-20578,Pediatrics,8,0,Monday,4,Friday,1,0,Attended
+APT-20579,Ophthalmology,15,3,Thursday,2,Wednesday,9,0,Attended
+APT-20580,Gynecology,1,1,Tuesday,4,Friday,11,0,Attended
+APT-20581,Dermatology,26,1,Tuesday,1,Tuesday,6,1,No-Show
+APT-20582,Neurology,25,0,Monday,3,Thursday,4,0,Attended
+APT-20583,Pediatrics,13,1,Tuesday,3,Thursday,3,1,No-Show
+APT-20584,General Medicine,11,0,Monday,3,Thursday,3,0,Attended
+APT-20585,Ophthalmology,8,4,Friday,4,Friday,2,0,Attended
+APT-20586,Neurology,22,1,Tuesday,1,Tuesday,2,1,No-Show
+APT-20587,Pediatrics,16,2,Wednesday,0,Monday,12,0,Attended
+APT-20588,Ophthalmology,6,0,Monday,3,Thursday,10,0,Attended
+APT-20589,Gynecology,2,3,Thursday,3,Thursday,5,1,No-Show
+APT-20590,Dermatology,1,1,Tuesday,2,Wednesday,9,0,Attended
+APT-20591,Orthopedics,21,4,Friday,0,Monday,2,0,Attended
+APT-20592,Gynecology,8,4,Friday,2,Wednesday,2,0,Attended
+APT-20593,Orthopedics,13,1,Tuesday,1,Tuesday,12,0,Attended
+APT-20594,General Medicine,9,4,Friday,1,Tuesday,6,1,No-Show
+APT-20595,Orthopedics,1,5,Saturday,2,Wednesday,10,0,Attended
+APT-20596,Pediatrics,1,3,Thursday,3,Thursday,2,1,No-Show
+APT-20597,General Medicine,5,4,Friday,0,Monday,12,1,No-Show
+APT-20598,Neurology,6,1,Tuesday,1,Tuesday,4,0,Attended
+APT-20599,Gynecology,6,2,Wednesday,1,Tuesday,6,0,Attended
+APT-20600,Gynecology,6,0,Monday,0,Monday,5,0,Attended
+APT-20601,Dermatology,38,0,Monday,3,Thursday,1,1,No-Show
+APT-20602,General Medicine,20,5,Saturday,4,Friday,6,1,No-Show
+APT-20603,Neurology,10,1,Tuesday,1,Tuesday,1,1,No-Show
+APT-20604,Gynecology,8,3,Thursday,3,Thursday,3,0,Attended
+APT-20605,General Medicine,8,3,Thursday,4,Friday,10,1,No-Show
+APT-20606,Cardiology,16,4,Friday,4,Friday,5,0,Attended
+APT-20607,Cardiology,8,5,Saturday,0,Monday,10,0,Attended
+APT-20608,General Medicine,18,1,Tuesday,4,Friday,5,0,Attended
+APT-20609,Gynecology,11,0,Monday,1,Tuesday,10,0,Attended
+APT-20610,Ophthalmology,38,1,Tuesday,1,Tuesday,6,1,No-Show
+APT-20611,Orthopedics,7,0,Monday,0,Monday,12,1,No-Show
+APT-20612,Cardiology,21,0,Monday,2,Wednesday,10,0,Attended
+APT-20613,Ophthalmology,2,1,Tuesday,0,Monday,8,1,No-Show
+APT-20614,Ophthalmology,4,3,Thursday,1,Tuesday,5,0,Attended
+APT-20615,Dermatology,35,2,Wednesday,1,Tuesday,11,0,Attended
+APT-20616,Neurology,17,1,Tuesday,3,Thursday,1,0,Attended
+APT-20617,Pediatrics,13,3,Thursday,4,Friday,5,1,No-Show
+APT-20618,Cardiology,8,1,Tuesday,1,Tuesday,3,0,Attended
+APT-20619,General Medicine,21,0,Monday,4,Friday,4,1,No-Show
+APT-20620,Orthopedics,22,3,Thursday,4,Friday,8,0,Attended
+APT-20621,Pediatrics,29,2,Wednesday,3,Thursday,7,1,No-Show
+APT-20622,Neurology,2,3,Thursday,0,Monday,11,0,Attended
+APT-20623,Ophthalmology,8,0,Monday,3,Thursday,5,0,Attended
+APT-20624,Neurology,11,3,Thursday,4,Friday,2,0,Attended
+APT-20625,Gynecology,29,2,Wednesday,3,Thursday,6,0,Attended
+APT-20626,Cardiology,12,2,Wednesday,1,Tuesday,11,0,Attended
+APT-20627,Neurology,22,2,Wednesday,2,Wednesday,6,1,No-Show
+APT-20628,Neurology,2,4,Friday,2,Wednesday,10,0,Attended
+APT-20629,Orthopedics,6,2,Wednesday,2,Wednesday,10,0,Attended
+APT-20630,Gynecology,25,2,Wednesday,0,Monday,11,1,No-Show
+APT-20631,Gynecology,7,5,Saturday,1,Tuesday,6,1,No-Show
+APT-20632,Ophthalmology,8,3,Thursday,3,Thursday,9,1,No-Show
+APT-20633,Orthopedics,29,2,Wednesday,4,Friday,11,1,No-Show
+APT-20634,Orthopedics,3,3,Thursday,0,Monday,8,0,Attended
+APT-20635,General Medicine,4,1,Tuesday,4,Friday,8,0,Attended
+APT-20636,Neurology,1,1,Tuesday,1,Tuesday,1,0,Attended
+APT-20637,Neurology,29,2,Wednesday,3,Thursday,5,0,Attended
+APT-20638,Gynecology,19,4,Friday,3,Thursday,7,0,Attended
+APT-20639,Neurology,19,4,Friday,3,Thursday,6,1,No-Show
+APT-20640,Dermatology,6,1,Tuesday,4,Friday,5,0,Attended
+APT-20641,Orthopedics,1,2,Wednesday,1,Tuesday,8,0,Attended
+APT-20642,Pediatrics,1,0,Monday,4,Friday,3,0,Attended
+APT-20643,Gynecology,25,5,Saturday,0,Monday,6,1,No-Show
+APT-20644,Cardiology,14,4,Friday,3,Thursday,5,0,Attended
+APT-20645,Gynecology,16,2,Wednesday,3,Thursday,8,1,No-Show
+APT-20646,Ophthalmology,11,3,Thursday,3,Thursday,4,0,Attended
+APT-20647,Pediatrics,3,3,Thursday,1,Tuesday,8,1,No-Show
+APT-20648,Ophthalmology,6,2,Wednesday,4,Friday,10,0,Attended
+APT-20649,General Medicine,2,0,Monday,0,Monday,2,0,Attended
+APT-20650,General Medicine,2,2,Wednesday,0,Monday,9,1,No-Show
+APT-20651,Ophthalmology,18,3,Thursday,3,Thursday,9,0,Attended
+APT-20652,Neurology,1,3,Thursday,2,Wednesday,10,1,No-Show
+APT-20653,Pediatrics,2,1,Tuesday,4,Friday,10,0,Attended
+APT-20654,Neurology,7,4,Friday,1,Tuesday,6,0,Attended
+APT-20655,Gynecology,9,0,Monday,0,Monday,4,0,Attended
+APT-20656,Dermatology,1,2,Wednesday,3,Thursday,4,1,No-Show
+APT-20657,General Medicine,12,3,Thursday,2,Wednesday,6,0,Attended
+APT-20658,General Medicine,10,3,Thursday,0,Monday,5,0,Attended
+APT-20659,Pediatrics,25,2,Wednesday,3,Thursday,6,0,Attended
+APT-20660,General Medicine,9,1,Tuesday,2,Wednesday,7,1,No-Show
+APT-20661,Dermatology,13,0,Monday,2,Wednesday,7,0,Attended
+APT-20662,Dermatology,4,2,Wednesday,2,Wednesday,9,0,Attended
+APT-20663,Dermatology,4,2,Wednesday,3,Thursday,8,1,No-Show
+APT-20664,Cardiology,2,0,Monday,3,Thursday,6,0,Attended
+APT-20665,Dermatology,4,3,Thursday,3,Thursday,12,0,Attended
+APT-20666,Dermatology,6,2,Wednesday,0,Monday,6,0,Attended
+APT-20667,Cardiology,23,3,Thursday,3,Thursday,5,0,Attended
+APT-20668,Neurology,3,3,Thursday,3,Thursday,1,0,Attended
+APT-20669,Gynecology,40,0,Monday,3,Thursday,9,1,No-Show
+APT-20670,Orthopedics,14,0,Monday,1,Tuesday,9,1,No-Show
+APT-20671,General Medicine,12,3,Thursday,4,Friday,9,0,Attended
+APT-20672,Dermatology,9,2,Wednesday,3,Thursday,11,0,Attended
+APT-20673,General Medicine,7,3,Thursday,0,Monday,8,0,Attended
+APT-20674,Pediatrics,4,3,Thursday,1,Tuesday,10,0,Attended
+APT-20675,General Medicine,1,3,Thursday,4,Friday,3,0,Attended
+APT-20676,Ophthalmology,3,4,Friday,0,Monday,1,0,Attended
+APT-20677,Neurology,29,2,Wednesday,4,Friday,11,1,No-Show
+APT-20678,Gynecology,14,2,Wednesday,3,Thursday,12,1,No-Show
+APT-20679,Cardiology,29,1,Tuesday,2,Wednesday,12,0,Attended
+APT-20680,General Medicine,4,0,Monday,1,Tuesday,8,1,No-Show
+APT-20681,General Medicine,2,2,Wednesday,1,Tuesday,7,1,No-Show
+APT-20682,General Medicine,9,1,Tuesday,4,Friday,5,0,Attended
+APT-20683,Orthopedics,3,4,Friday,1,Tuesday,10,0,Attended
+APT-20684,Orthopedics,10,2,Wednesday,3,Thursday,7,0,Attended
+APT-20685,Pediatrics,1,2,Wednesday,1,Tuesday,10,1,No-Show
+APT-20686,Cardiology,0,1,Tuesday,0,Monday,4,1,No-Show
+APT-20687,General Medicine,12,0,Monday,0,Monday,9,1,No-Show
+APT-20688,General Medicine,30,0,Monday,2,Wednesday,11,1,No-Show
+APT-20689,General Medicine,12,1,Tuesday,4,Friday,10,1,No-Show
+APT-20690,General Medicine,14,0,Monday,1,Tuesday,2,0,Attended
+APT-20691,Orthopedics,9,2,Wednesday,1,Tuesday,9,0,Attended
+APT-20692,Neurology,10,4,Friday,1,Tuesday,9,0,Attended
+APT-20693,Neurology,1,4,Friday,2,Wednesday,5,0,Attended
+APT-20694,Pediatrics,4,3,Thursday,1,Tuesday,11,0,Attended
+APT-20695,Ophthalmology,23,0,Monday,4,Friday,1,1,No-Show
+APT-20696,Dermatology,6,4,Friday,2,Wednesday,7,1,No-Show
+APT-20697,Cardiology,22,4,Friday,2,Wednesday,10,0,Attended
+APT-20698,Neurology,9,0,Monday,0,Monday,10,0,Attended
+APT-20699,Ophthalmology,10,3,Thursday,4,Friday,4,0,Attended
+APT-20700,Gynecology,6,1,Tuesday,1,Tuesday,9,0,Attended
+APT-20701,Gynecology,15,3,Thursday,0,Monday,6,0,Attended
+APT-20702,General Medicine,19,5,Saturday,3,Thursday,3,0,Attended
+APT-20703,Gynecology,3,0,Monday,2,Wednesday,6,0,Attended
+APT-20704,Neurology,1,4,Friday,1,Tuesday,10,0,Attended
+APT-20705,Pediatrics,0,2,Wednesday,1,Tuesday,6,0,Attended
+APT-20706,Dermatology,13,4,Friday,3,Thursday,5,0,Attended
+APT-20707,Neurology,12,2,Wednesday,0,Monday,2,1,No-Show
+APT-20708,Pediatrics,48,4,Friday,3,Thursday,10,1,No-Show
+APT-20709,Gynecology,9,0,Monday,2,Wednesday,10,0,Attended
+APT-20710,Orthopedics,7,1,Tuesday,1,Tuesday,2,0,Attended
+APT-20711,Dermatology,11,0,Monday,1,Tuesday,7,0,Attended
+APT-20712,Pediatrics,11,4,Friday,1,Tuesday,2,1,No-Show
+APT-20713,Ophthalmology,7,3,Thursday,3,Thursday,12,0,Attended
+APT-20714,Neurology,3,4,Friday,2,Wednesday,6,0,Attended
+APT-20715,Orthopedics,8,4,Friday,1,Tuesday,5,0,Attended
+APT-20716,Ophthalmology,8,0,Monday,2,Wednesday,4,1,No-Show
+APT-20717,Pediatrics,8,1,Tuesday,5,Saturday,7,0,Attended
+APT-20718,Pediatrics,17,0,Monday,1,Tuesday,8,0,Attended
+APT-20719,Gynecology,8,0,Monday,4,Friday,4,1,No-Show
+APT-20720,Ophthalmology,1,1,Tuesday,1,Tuesday,1,1,No-Show
+APT-20721,Neurology,4,2,Wednesday,0,Monday,1,0,Attended
+APT-20722,Dermatology,7,1,Tuesday,0,Monday,1,0,Attended
+APT-20723,Orthopedics,9,0,Monday,1,Tuesday,11,0,Attended
+APT-20724,Gynecology,13,0,Monday,0,Monday,1,1,No-Show
+APT-20725,General Medicine,9,0,Monday,0,Monday,5,0,Attended
+APT-20726,Cardiology,0,4,Friday,4,Friday,4,0,Attended
+APT-20727,Dermatology,2,3,Thursday,4,Friday,9,1,No-Show
+APT-20728,Gynecology,14,4,Friday,3,Thursday,3,1,No-Show
+APT-20729,Orthopedics,7,1,Tuesday,0,Monday,7,0,Attended
+APT-20730,Ophthalmology,10,1,Tuesday,0,Monday,11,0,Attended
+APT-20731,Pediatrics,6,3,Thursday,0,Monday,8,0,Attended
+APT-20732,Ophthalmology,4,1,Tuesday,3,Thursday,6,1,No-Show
+APT-20733,Gynecology,6,1,Tuesday,4,Friday,12,0,Attended
+APT-20734,Orthopedics,10,1,Tuesday,1,Tuesday,10,0,Attended
+APT-20735,Ophthalmology,8,0,Monday,0,Monday,1,1,No-Show
+APT-20736,Ophthalmology,18,1,Tuesday,2,Wednesday,8,0,Attended
+APT-20737,Cardiology,1,1,Tuesday,1,Tuesday,10,0,Attended
+APT-20738,Neurology,1,3,Thursday,1,Tuesday,3,1,No-Show
+APT-20739,Gynecology,7,0,Monday,2,Wednesday,8,0,Attended
+APT-20740,Cardiology,13,0,Monday,3,Thursday,12,0,Attended
+APT-20741,Gynecology,16,3,Thursday,0,Monday,4,0,Attended
+APT-20742,General Medicine,4,0,Monday,0,Monday,8,1,No-Show
+APT-20743,General Medicine,0,1,Tuesday,5,Saturday,11,1,No-Show
+APT-20744,Cardiology,5,4,Friday,0,Monday,1,0,Attended
+APT-20745,Dermatology,12,0,Monday,0,Monday,3,0,Attended
+APT-20746,Dermatology,8,0,Monday,0,Monday,6,1,No-Show
+APT-20747,Ophthalmology,14,2,Wednesday,0,Monday,9,1,No-Show
+APT-20748,Ophthalmology,22,1,Tuesday,1,Tuesday,2,1,No-Show
+APT-20749,Pediatrics,7,2,Wednesday,3,Thursday,11,0,Attended
+APT-20750,General Medicine,5,3,Thursday,1,Tuesday,1,0,Attended
+APT-20751,Gynecology,3,0,Monday,1,Tuesday,10,0,Attended
+APT-20752,Pediatrics,1,2,Wednesday,3,Thursday,3,1,No-Show
+APT-20753,General Medicine,1,2,Wednesday,2,Wednesday,4,0,Attended
+APT-20754,Cardiology,4,0,Monday,4,Friday,11,1,No-Show
+APT-20755,Dermatology,20,2,Wednesday,4,Friday,5,0,Attended
+APT-20756,Ophthalmology,15,1,Tuesday,0,Monday,3,0,Attended
+APT-20757,Dermatology,5,2,Wednesday,3,Thursday,10,0,Attended
+APT-20758,Cardiology,40,0,Monday,2,Wednesday,11,1,No-Show
+APT-20759,Pediatrics,4,2,Wednesday,4,Friday,2,1,No-Show
+APT-20760,Pediatrics,24,1,Tuesday,2,Wednesday,2,1,No-Show
+APT-20761,Orthopedics,28,3,Thursday,4,Friday,7,0,Attended
+APT-20762,Ophthalmology,13,0,Monday,3,Thursday,9,0,Attended
+APT-20763,Ophthalmology,4,1,Tuesday,1,Tuesday,10,0,Attended
+APT-20764,Gynecology,6,2,Wednesday,2,Wednesday,2,0,Attended
+APT-20765,Ophthalmology,10,3,Thursday,5,Saturday,7,0,Attended
+APT-20766,General Medicine,1,2,Wednesday,4,Friday,7,1,No-Show
+APT-20767,Pediatrics,3,3,Thursday,0,Monday,11,1,No-Show
+APT-20768,Cardiology,2,3,Thursday,3,Thursday,7,0,Attended
+APT-20769,Pediatrics,13,4,Friday,1,Tuesday,3,1,No-Show
+APT-20770,Dermatology,22,1,Tuesday,0,Monday,12,0,Attended
+APT-20771,General Medicine,15,2,Wednesday,1,Tuesday,7,1,No-Show
+APT-20772,Ophthalmology,19,4,Friday,0,Monday,1,0,Attended
+APT-20773,Gynecology,3,4,Friday,3,Thursday,10,0,Attended
+APT-20774,Gynecology,6,4,Friday,1,Tuesday,1,1,No-Show
+APT-20775,Gynecology,6,1,Tuesday,3,Thursday,5,1,No-Show
+APT-20776,Neurology,12,0,Monday,0,Monday,2,0,Attended
+APT-20777,Orthopedics,4,2,Wednesday,1,Tuesday,9,0,Attended
+APT-20778,General Medicine,18,3,Thursday,1,Tuesday,7,1,No-Show
+APT-20779,Dermatology,27,2,Wednesday,0,Monday,4,0,Attended
+APT-20780,Ophthalmology,13,2,Wednesday,0,Monday,4,1,No-Show
+APT-20781,Dermatology,6,3,Thursday,0,Monday,2,0,Attended
+APT-20782,Dermatology,3,1,Tuesday,2,Wednesday,5,0,Attended
+APT-20783,Ophthalmology,2,4,Friday,1,Tuesday,4,1,No-Show
+APT-20784,Dermatology,0,1,Tuesday,1,Tuesday,12,0,Attended
+APT-20785,Gynecology,7,1,Tuesday,1,Tuesday,1,0,Attended
+APT-20786,Cardiology,6,2,Wednesday,4,Friday,12,1,No-Show
+APT-20787,Orthopedics,17,3,Thursday,4,Friday,8,0,Attended
+APT-20788,Neurology,4,0,Monday,2,Wednesday,3,1,No-Show
+APT-20789,Dermatology,7,0,Monday,1,Tuesday,6,1,No-Show
+APT-20790,Dermatology,11,4,Friday,0,Monday,4,1,No-Show
+APT-20791,Pediatrics,13,0,Monday,4,Friday,9,1,No-Show
+APT-20792,Orthopedics,16,2,Wednesday,0,Monday,7,1,No-Show
+APT-20793,General Medicine,10,2,Wednesday,1,Tuesday,9,0,Attended
+APT-20794,Orthopedics,1,2,Wednesday,1,Tuesday,10,0,Attended
+APT-20795,Orthopedics,12,2,Wednesday,1,Tuesday,3,0,Attended
+APT-20796,Ophthalmology,4,1,Tuesday,0,Monday,1,0,Attended
+APT-20797,Ophthalmology,23,2,Wednesday,3,Thursday,5,0,Attended
+APT-20798,Ophthalmology,8,1,Tuesday,0,Monday,3,0,Attended
+APT-20799,Neurology,10,3,Thursday,2,Wednesday,6,0,Attended
+APT-20800,Gynecology,51,0,Monday,0,Monday,8,1,No-Show
+APT-20801,Orthopedics,16,2,Wednesday,0,Monday,11,0,Attended
+APT-20802,Neurology,12,0,Monday,4,Friday,4,1,No-Show
+APT-20803,Dermatology,7,1,Tuesday,0,Monday,5,0,Attended
+APT-20804,Ophthalmology,2,0,Monday,3,Thursday,5,0,Attended
+APT-20805,Dermatology,7,0,Monday,2,Wednesday,4,1,No-Show
+APT-20806,Ophthalmology,3,3,Thursday,0,Monday,4,1,No-Show
+APT-20807,Cardiology,30,1,Tuesday,4,Friday,4,0,Attended
+APT-20808,Neurology,12,4,Friday,1,Tuesday,4,0,Attended
+APT-20809,Neurology,22,4,Friday,4,Friday,4,0,Attended
+APT-20810,Gynecology,4,2,Wednesday,0,Monday,5,0,Attended
+APT-20811,General Medicine,3,0,Monday,4,Friday,2,1,No-Show
+APT-20812,Pediatrics,15,1,Tuesday,0,Monday,2,1,No-Show
+APT-20813,Orthopedics,3,3,Thursday,2,Wednesday,9,0,Attended
+APT-20814,General Medicine,5,1,Tuesday,3,Thursday,2,1,No-Show
+APT-20815,Neurology,31,0,Monday,4,Friday,6,0,Attended
+APT-20816,General Medicine,5,2,Wednesday,4,Friday,2,1,No-Show
+APT-20817,Cardiology,1,4,Friday,3,Thursday,5,0,Attended
+APT-20818,Pediatrics,0,3,Thursday,4,Friday,4,0,Attended
+APT-20819,Gynecology,1,0,Monday,0,Monday,12,0,Attended
+APT-20820,Neurology,23,3,Thursday,1,Tuesday,7,0,Attended
+APT-20821,Neurology,4,1,Tuesday,1,Tuesday,7,0,Attended
+APT-20822,Orthopedics,50,0,Monday,1,Tuesday,6,1,No-Show
+APT-20823,Gynecology,28,4,Friday,1,Tuesday,10,1,No-Show
+APT-20824,Gynecology,37,1,Tuesday,2,Wednesday,5,1,No-Show
+APT-20825,Ophthalmology,19,1,Tuesday,0,Monday,1,1,No-Show
+APT-20826,Pediatrics,14,0,Monday,3,Thursday,12,1,No-Show
+APT-20827,Cardiology,3,4,Friday,0,Monday,3,0,Attended
+APT-20828,Dermatology,8,3,Thursday,1,Tuesday,9,1,No-Show
+APT-20829,General Medicine,15,2,Wednesday,2,Wednesday,1,0,Attended
+APT-20830,Gynecology,18,3,Thursday,3,Thursday,5,0,Attended
+APT-20831,Orthopedics,2,0,Monday,3,Thursday,2,0,Attended
+APT-20832,Neurology,7,2,Wednesday,2,Wednesday,4,1,No-Show
+APT-20833,Dermatology,8,1,Tuesday,0,Monday,11,1,No-Show
+APT-20834,Cardiology,7,0,Monday,2,Wednesday,1,0,Attended
+APT-20835,Pediatrics,2,2,Wednesday,0,Monday,3,0,Attended
+APT-20836,Gynecology,34,4,Friday,1,Tuesday,10,1,No-Show
+APT-20837,General Medicine,7,0,Monday,1,Tuesday,7,0,Attended
+APT-20838,Gynecology,3,1,Tuesday,0,Monday,10,1,No-Show
+APT-20839,Orthopedics,34,0,Monday,1,Tuesday,3,1,No-Show
+APT-20840,Gynecology,28,1,Tuesday,4,Friday,4,1,No-Show
+APT-20841,Gynecology,9,4,Friday,4,Friday,2,0,Attended
+APT-20842,Gynecology,5,2,Wednesday,1,Tuesday,3,1,No-Show
+APT-20843,Neurology,1,2,Wednesday,0,Monday,9,0,Attended
+APT-20844,Neurology,13,3,Thursday,0,Monday,3,0,Attended
+APT-20845,Dermatology,5,0,Monday,1,Tuesday,11,1,No-Show
+APT-20846,Dermatology,8,2,Wednesday,4,Friday,5,1,No-Show
+APT-20847,General Medicine,32,1,Tuesday,0,Monday,2,1,No-Show
+APT-20848,Pediatrics,4,2,Wednesday,3,Thursday,4,0,Attended
+APT-20849,Cardiology,13,5,Saturday,0,Monday,12,0,Attended
+APT-20850,Ophthalmology,16,3,Thursday,4,Friday,7,0,Attended
+APT-20851,Pediatrics,22,1,Tuesday,1,Tuesday,7,0,Attended
+APT-20852,Pediatrics,7,3,Thursday,3,Thursday,12,1,No-Show
+APT-20853,Pediatrics,7,0,Monday,1,Tuesday,3,1,No-Show
+APT-20854,Ophthalmology,7,0,Monday,2,Wednesday,5,0,Attended
+APT-20855,General Medicine,12,0,Monday,0,Monday,1,0,Attended
+APT-20856,Ophthalmology,27,1,Tuesday,0,Monday,10,1,No-Show
+APT-20857,General Medicine,6,2,Wednesday,4,Friday,10,0,Attended
+APT-20858,Ophthalmology,0,2,Wednesday,4,Friday,10,0,Attended
+APT-20859,Cardiology,18,4,Friday,4,Friday,11,0,Attended
+APT-20860,Gynecology,9,2,Wednesday,2,Wednesday,1,0,Attended
+APT-20861,Pediatrics,13,2,Wednesday,3,Thursday,5,0,Attended
+APT-20862,Gynecology,1,0,Monday,0,Monday,10,1,No-Show
+APT-20863,General Medicine,5,0,Monday,1,Tuesday,9,0,Attended
+APT-20864,Ophthalmology,16,2,Wednesday,1,Tuesday,1,1,No-Show
+APT-20865,Cardiology,2,1,Tuesday,2,Wednesday,1,0,Attended
+APT-20866,Ophthalmology,13,3,Thursday,1,Tuesday,4,0,Attended
+APT-20867,Gynecology,8,0,Monday,0,Monday,4,0,Attended
+APT-20868,Neurology,4,0,Monday,2,Wednesday,2,0,Attended
+APT-20869,Cardiology,3,2,Wednesday,3,Thursday,9,1,No-Show
+APT-20870,Pediatrics,2,1,Tuesday,1,Tuesday,9,0,Attended
+APT-20871,Orthopedics,9,0,Monday,0,Monday,2,0,Attended
+APT-20872,Pediatrics,10,3,Thursday,0,Monday,9,0,Attended
+APT-20873,Orthopedics,6,0,Monday,0,Monday,6,0,Attended
+APT-20874,Cardiology,2,2,Wednesday,1,Tuesday,8,0,Attended
+APT-20875,Neurology,12,1,Tuesday,2,Wednesday,10,0,Attended
+APT-20876,Gynecology,18,0,Monday,2,Wednesday,4,0,Attended
+APT-20877,Neurology,14,1,Tuesday,3,Thursday,2,1,No-Show
+APT-20878,General Medicine,38,3,Thursday,1,Tuesday,2,0,Attended
+APT-20879,Neurology,7,1,Tuesday,3,Thursday,9,0,Attended
+APT-20880,Dermatology,25,3,Thursday,0,Monday,1,0,Attended
+APT-20881,Cardiology,4,0,Monday,2,Wednesday,12,0,Attended
+APT-20882,Gynecology,3,3,Thursday,3,Thursday,7,0,Attended
+APT-20883,Gynecology,9,1,Tuesday,0,Monday,11,0,Attended
+APT-20884,General Medicine,29,3,Thursday,0,Monday,3,1,No-Show
+APT-20885,Gynecology,6,2,Wednesday,4,Friday,3,0,Attended
+APT-20886,Neurology,1,4,Friday,1,Tuesday,2,1,No-Show
+APT-20887,Cardiology,18,1,Tuesday,3,Thursday,10,1,No-Show
+APT-20888,Pediatrics,8,0,Monday,0,Monday,6,0,Attended
+APT-20889,Neurology,11,0,Monday,3,Thursday,10,0,Attended
+APT-20890,Ophthalmology,3,3,Thursday,1,Tuesday,2,0,Attended
+APT-20891,Orthopedics,9,2,Wednesday,0,Monday,10,1,No-Show
+APT-20892,Cardiology,1,3,Thursday,2,Wednesday,4,0,Attended
+APT-20893,Gynecology,34,1,Tuesday,1,Tuesday,10,1,No-Show
+APT-20894,General Medicine,20,1,Tuesday,1,Tuesday,9,1,No-Show
+APT-20895,Pediatrics,9,0,Monday,0,Monday,9,1,No-Show
+APT-20896,Dermatology,17,4,Friday,0,Monday,6,0,Attended
+APT-20897,Pediatrics,4,3,Thursday,1,Tuesday,4,1,No-Show
+APT-20898,Neurology,20,4,Friday,0,Monday,7,0,Attended
+APT-20899,Orthopedics,6,1,Tuesday,4,Friday,1,1,No-Show
+APT-20900,Pediatrics,5,2,Wednesday,0,Monday,12,0,Attended
+APT-20901,Dermatology,3,3,Thursday,2,Wednesday,4,0,Attended
+APT-20902,Ophthalmology,12,1,Tuesday,0,Monday,5,0,Attended
+APT-20903,General Medicine,8,4,Friday,1,Tuesday,8,0,Attended
+APT-20904,Cardiology,25,4,Friday,4,Friday,12,0,Attended
+APT-20905,Orthopedics,2,4,Friday,0,Monday,2,0,Attended
+APT-20906,Dermatology,12,3,Thursday,4,Friday,12,0,Attended
+APT-20907,Gynecology,22,1,Tuesday,0,Monday,5,1,No-Show
+APT-20908,Neurology,10,1,Tuesday,3,Thursday,6,1,No-Show
+APT-20909,Neurology,6,4,Friday,2,Wednesday,5,1,No-Show
+APT-20910,Neurology,10,0,Monday,4,Friday,9,0,Attended
+APT-20911,Gynecology,24,3,Thursday,2,Wednesday,10,0,Attended
+APT-20912,Gynecology,24,3,Thursday,2,Wednesday,1,0,Attended
+APT-20913,Orthopedics,7,2,Wednesday,0,Monday,3,0,Attended
+APT-20914,Pediatrics,24,5,Saturday,0,Monday,2,1,No-Show
+APT-20915,Orthopedics,8,1,Tuesday,4,Friday,12,0,Attended
+APT-20916,Neurology,17,1,Tuesday,1,Tuesday,3,0,Attended
+APT-20917,Ophthalmology,13,0,Monday,1,Tuesday,10,1,No-Show
+APT-20918,Dermatology,5,2,Wednesday,3,Thursday,9,0,Attended
+APT-20919,Cardiology,3,1,Tuesday,1,Tuesday,9,1,No-Show
+APT-20920,Cardiology,22,1,Tuesday,4,Friday,10,0,Attended
+APT-20921,Orthopedics,27,3,Thursday,3,Thursday,2,1,No-Show
+APT-20922,Neurology,12,4,Friday,2,Wednesday,3,0,Attended
+APT-20923,Gynecology,8,0,Monday,4,Friday,4,0,Attended
+APT-20924,General Medicine,2,1,Tuesday,0,Monday,9,1,No-Show
+APT-20925,Ophthalmology,22,4,Friday,1,Tuesday,3,1,No-Show
+APT-20926,Orthopedics,11,0,Monday,2,Wednesday,7,0,Attended
+APT-20927,Neurology,6,0,Monday,0,Monday,12,0,Attended
+APT-20928,Pediatrics,17,0,Monday,3,Thursday,3,0,Attended
+APT-20929,Cardiology,1,2,Wednesday,4,Friday,7,0,Attended
+APT-20930,Cardiology,2,0,Monday,1,Tuesday,7,0,Attended
+APT-20931,Ophthalmology,4,4,Friday,1,Tuesday,9,0,Attended
+APT-20932,Cardiology,13,2,Wednesday,4,Friday,2,0,Attended
+APT-20933,General Medicine,10,2,Wednesday,1,Tuesday,6,0,Attended
+APT-20934,Neurology,14,1,Tuesday,2,Wednesday,9,1,No-Show
+APT-20935,Neurology,21,2,Wednesday,1,Tuesday,12,0,Attended
+APT-20936,Ophthalmology,15,3,Thursday,4,Friday,12,0,Attended
+APT-20937,Neurology,34,3,Thursday,2,Wednesday,2,0,Attended
+APT-20938,Gynecology,21,3,Thursday,3,Thursday,2,0,Attended
+APT-20939,Ophthalmology,7,2,Wednesday,3,Thursday,5,0,Attended
+APT-20940,Neurology,5,4,Friday,1,Tuesday,10,0,Attended
+APT-20941,General Medicine,8,3,Thursday,1,Tuesday,10,1,No-Show
+APT-20942,Dermatology,15,3,Thursday,4,Friday,12,0,Attended
+APT-20943,Orthopedics,5,0,Monday,1,Tuesday,10,0,Attended
+APT-20944,Orthopedics,16,0,Monday,3,Thursday,8,1,No-Show
+APT-20945,Neurology,14,0,Monday,4,Friday,11,1,No-Show
+APT-20946,Pediatrics,3,3,Thursday,2,Wednesday,9,0,Attended
+APT-20947,Cardiology,20,1,Tuesday,3,Thursday,2,1,No-Show
+APT-20948,General Medicine,12,1,Tuesday,3,Thursday,5,0,Attended
+APT-20949,Pediatrics,33,4,Friday,4,Friday,7,1,No-Show
+APT-20950,Gynecology,8,4,Friday,1,Tuesday,6,1,No-Show
+APT-20951,Pediatrics,6,4,Friday,0,Monday,6,1,No-Show
+APT-20952,Neurology,2,1,Tuesday,1,Tuesday,7,0,Attended
+APT-20953,General Medicine,2,3,Thursday,3,Thursday,3,0,Attended
+APT-20954,Orthopedics,18,1,Tuesday,1,Tuesday,3,1,No-Show
+APT-20955,Cardiology,31,0,Monday,3,Thursday,10,0,Attended
+APT-20956,Orthopedics,7,0,Monday,1,Tuesday,9,0,Attended
+APT-20957,Pediatrics,7,1,Tuesday,2,Wednesday,8,0,Attended
+APT-20958,Gynecology,9,1,Tuesday,0,Monday,5,0,Attended
+APT-20959,Cardiology,21,3,Thursday,3,Thursday,6,0,Attended
+APT-20960,Dermatology,3,0,Monday,2,Wednesday,11,0,Attended
+APT-20961,Pediatrics,10,3,Thursday,0,Monday,12,1,No-Show
+APT-20962,Orthopedics,19,2,Wednesday,1,Tuesday,10,0,Attended
+APT-20963,Orthopedics,13,1,Tuesday,3,Thursday,1,0,Attended
+APT-20964,Neurology,15,2,Wednesday,2,Wednesday,10,1,No-Show
+APT-20965,Orthopedics,13,1,Tuesday,0,Monday,12,0,Attended
+APT-20966,General Medicine,25,2,Wednesday,4,Friday,1,0,Attended
+APT-20967,Pediatrics,29,1,Tuesday,3,Thursday,4,0,Attended
+APT-20968,Ophthalmology,24,0,Monday,4,Friday,2,0,Attended
+APT-20969,Ophthalmology,9,0,Monday,1,Tuesday,11,1,No-Show
+APT-20970,Gynecology,1,2,Wednesday,2,Wednesday,7,0,Attended
+APT-20971,Cardiology,7,4,Friday,4,Friday,2,0,Attended
+APT-20972,Orthopedics,9,1,Tuesday,2,Wednesday,10,1,No-Show
+APT-20973,Neurology,30,3,Thursday,3,Thursday,2,0,Attended
+APT-20974,Neurology,4,3,Thursday,1,Tuesday,5,0,Attended
+APT-20975,Orthopedics,1,4,Friday,1,Tuesday,4,1,No-Show
+APT-20976,General Medicine,5,3,Thursday,0,Monday,8,0,Attended
+APT-20977,Neurology,4,2,Wednesday,0,Monday,4,0,Attended
+APT-20978,Ophthalmology,1,3,Thursday,0,Monday,12,0,Attended
+APT-20979,Cardiology,8,4,Friday,0,Monday,6,1,No-Show
+APT-20980,Pediatrics,9,1,Tuesday,4,Friday,5,1,No-Show
+APT-20981,Dermatology,1,1,Tuesday,1,Tuesday,11,0,Attended
+APT-20982,General Medicine,6,0,Monday,3,Thursday,2,1,No-Show
+APT-20983,Gynecology,3,3,Thursday,3,Thursday,11,0,Attended
+APT-20984,Gynecology,9,3,Thursday,2,Wednesday,12,1,No-Show
+APT-20985,Neurology,10,0,Monday,0,Monday,8,0,Attended
+APT-20986,Pediatrics,3,2,Wednesday,3,Thursday,2,0,Attended
+APT-20987,Dermatology,20,2,Wednesday,2,Wednesday,9,0,Attended
+APT-20988,Gynecology,8,0,Monday,3,Thursday,9,1,No-Show
+APT-20989,Orthopedics,4,4,Friday,3,Thursday,3,0,Attended
+APT-20990,Orthopedics,1,0,Monday,4,Friday,4,1,No-Show
+APT-20991,Cardiology,11,0,Monday,2,Wednesday,8,0,Attended
+APT-20992,Dermatology,13,2,Wednesday,1,Tuesday,9,0,Attended
+APT-20993,Orthopedics,5,3,Thursday,2,Wednesday,3,0,Attended
+APT-20994,Gynecology,9,0,Monday,0,Monday,5,0,Attended
+APT-20995,Orthopedics,29,3,Thursday,4,Friday,11,1,No-Show
+APT-20996,Ophthalmology,18,2,Wednesday,0,Monday,8,0,Attended
+APT-20997,Neurology,0,0,Monday,1,Tuesday,3,0,Attended
+APT-20998,Gynecology,4,0,Monday,3,Thursday,7,0,Attended
+APT-20999,Gynecology,7,2,Wednesday,2,Wednesday,11,0,Attended
+APT-21000,Gynecology,9,1,Tuesday,1,Tuesday,8,0,Attended
+APT-21001,Cardiology,10,4,Friday,2,Wednesday,10,1,No-Show
+APT-21002,Pediatrics,12,3,Thursday,4,Friday,11,0,Attended
+APT-21003,Gynecology,7,4,Friday,1,Tuesday,3,0,Attended
+APT-21004,Orthopedics,8,1,Tuesday,4,Friday,2,0,Attended
+APT-21005,Ophthalmology,18,4,Friday,0,Monday,10,0,Attended
+APT-21006,Gynecology,11,1,Tuesday,3,Thursday,7,1,No-Show
+APT-21007,General Medicine,2,1,Tuesday,4,Friday,12,0,Attended
+APT-21008,General Medicine,9,0,Monday,0,Monday,9,0,Attended
+APT-21009,Pediatrics,7,0,Monday,1,Tuesday,1,0,Attended
+APT-21010,Dermatology,0,3,Thursday,0,Monday,3,0,Attended
+APT-21011,Cardiology,10,2,Wednesday,3,Thursday,5,0,Attended
+APT-21012,Ophthalmology,2,1,Tuesday,2,Wednesday,3,1,No-Show
+APT-21013,Neurology,19,2,Wednesday,2,Wednesday,1,0,Attended
+APT-21014,Ophthalmology,12,1,Tuesday,0,Monday,7,1,No-Show
+APT-21015,General Medicine,2,2,Wednesday,0,Monday,7,1,No-Show
+APT-21016,General Medicine,18,1,Tuesday,0,Monday,10,0,Attended
+APT-21017,Pediatrics,25,3,Thursday,1,Tuesday,12,1,No-Show
+APT-21018,Dermatology,6,3,Thursday,2,Wednesday,8,0,Attended
+APT-21019,Dermatology,7,2,Wednesday,4,Friday,5,0,Attended
+APT-21020,Pediatrics,17,1,Tuesday,3,Thursday,10,0,Attended
+APT-21021,Gynecology,24,1,Tuesday,1,Tuesday,12,0,Attended
+APT-21022,Ophthalmology,1,3,Thursday,4,Friday,5,0,Attended
+APT-21023,General Medicine,2,1,Tuesday,3,Thursday,5,0,Attended
+APT-21024,Ophthalmology,5,0,Monday,4,Friday,1,0,Attended
+APT-21025,Ophthalmology,6,0,Monday,2,Wednesday,10,1,No-Show
+APT-21026,Cardiology,16,2,Wednesday,1,Tuesday,5,0,Attended
+APT-21027,General Medicine,24,2,Wednesday,0,Monday,6,0,Attended
+APT-21028,Dermatology,25,4,Friday,3,Thursday,12,1,No-Show
+APT-21029,Neurology,0,1,Tuesday,0,Monday,1,1,No-Show
+APT-21030,Ophthalmology,3,1,Tuesday,1,Tuesday,11,0,Attended
+APT-21031,General Medicine,4,3,Thursday,2,Wednesday,7,1,No-Show
+APT-21032,Ophthalmology,3,3,Thursday,2,Wednesday,1,0,Attended
+APT-21033,Cardiology,12,1,Tuesday,2,Wednesday,11,0,Attended
+APT-21034,Gynecology,13,2,Wednesday,0,Monday,2,1,No-Show
+APT-21035,Orthopedics,8,1,Tuesday,1,Tuesday,2,0,Attended
+APT-21036,General Medicine,8,4,Friday,2,Wednesday,5,1,No-Show
+APT-21037,Pediatrics,6,0,Monday,4,Friday,10,0,Attended
+APT-21038,Orthopedics,6,4,Friday,3,Thursday,7,1,No-Show
+APT-21039,Ophthalmology,29,3,Thursday,4,Friday,1,0,Attended
+APT-21040,Pediatrics,15,2,Wednesday,3,Thursday,10,1,No-Show
+APT-21041,Pediatrics,6,0,Monday,2,Wednesday,1,1,No-Show
+APT-21042,Pediatrics,7,2,Wednesday,0,Monday,1,0,Attended
+APT-21043,General Medicine,12,1,Tuesday,3,Thursday,6,1,No-Show
+APT-21044,Dermatology,2,0,Monday,2,Wednesday,2,0,Attended
+APT-21045,Ophthalmology,9,3,Thursday,2,Wednesday,1,1,No-Show
+APT-21046,Orthopedics,15,4,Friday,2,Wednesday,6,0,Attended
+APT-21047,Cardiology,13,2,Wednesday,2,Wednesday,2,0,Attended
+APT-21048,Dermatology,3,3,Thursday,1,Tuesday,6,0,Attended
+APT-21049,Ophthalmology,4,0,Monday,2,Wednesday,10,0,Attended
+APT-21050,Gynecology,0,1,Tuesday,0,Monday,8,0,Attended
+APT-21051,Gynecology,16,0,Monday,3,Thursday,2,1,No-Show
+APT-21052,General Medicine,38,2,Wednesday,0,Monday,11,1,No-Show
+APT-21053,Pediatrics,3,4,Friday,0,Monday,9,0,Attended
+APT-21054,Cardiology,21,3,Thursday,1,Tuesday,8,0,Attended
+APT-21055,Ophthalmology,36,0,Monday,2,Wednesday,12,0,Attended
+APT-21056,Orthopedics,5,1,Tuesday,1,Tuesday,10,1,No-Show
+APT-21057,Ophthalmology,7,2,Wednesday,1,Tuesday,1,0,Attended
+APT-21058,Dermatology,10,1,Tuesday,2,Wednesday,7,1,No-Show
+APT-21059,Gynecology,13,3,Thursday,1,Tuesday,10,0,Attended
+APT-21060,Neurology,11,3,Thursday,4,Friday,6,0,Attended
+APT-21061,Dermatology,5,2,Wednesday,4,Friday,6,1,No-Show
+APT-21062,Ophthalmology,14,1,Tuesday,2,Wednesday,6,0,Attended
+APT-21063,Cardiology,6,1,Tuesday,1,Tuesday,6,0,Attended
+APT-21064,Ophthalmology,12,0,Monday,3,Thursday,10,0,Attended
+APT-21065,Ophthalmology,8,1,Tuesday,0,Monday,7,1,No-Show
+APT-21066,General Medicine,0,1,Tuesday,2,Wednesday,12,0,Attended
+APT-21067,Orthopedics,23,3,Thursday,1,Tuesday,3,0,Attended
+APT-21068,Cardiology,4,3,Thursday,4,Friday,6,0,Attended
+APT-21069,Ophthalmology,25,0,Monday,0,Monday,3,0,Attended
+APT-21070,Pediatrics,20,1,Tuesday,2,Wednesday,7,1,No-Show
+APT-21071,Orthopedics,10,0,Monday,3,Thursday,7,1,No-Show
+APT-21072,Dermatology,13,0,Monday,2,Wednesday,8,0,Attended
+APT-21073,Cardiology,15,3,Thursday,0,Monday,2,1,No-Show
+APT-21074,Dermatology,7,0,Monday,4,Friday,9,0,Attended
+APT-21075,Gynecology,7,1,Tuesday,2,Wednesday,5,0,Attended
+APT-21076,Ophthalmology,14,0,Monday,2,Wednesday,9,0,Attended
+APT-21077,Dermatology,8,4,Friday,0,Monday,10,1,No-Show
+APT-21078,Dermatology,5,2,Wednesday,2,Wednesday,5,0,Attended
+APT-21079,General Medicine,3,1,Tuesday,1,Tuesday,7,0,Attended
+APT-21080,Dermatology,12,2,Wednesday,0,Monday,11,1,No-Show
+APT-21081,Pediatrics,4,3,Thursday,0,Monday,9,0,Attended
+APT-21082,Pediatrics,17,4,Friday,3,Thursday,4,0,Attended
+APT-21083,Orthopedics,18,1,Tuesday,0,Monday,2,1,No-Show
+APT-21084,Ophthalmology,13,4,Friday,0,Monday,9,0,Attended
+APT-21085,Neurology,16,4,Friday,2,Wednesday,2,1,No-Show
+APT-21086,Gynecology,13,4,Friday,3,Thursday,3,1,No-Show
+APT-21087,Dermatology,16,2,Wednesday,0,Monday,10,0,Attended
+APT-21088,Dermatology,16,2,Wednesday,2,Wednesday,2,0,Attended
+APT-21089,Cardiology,11,1,Tuesday,0,Monday,3,0,Attended
+APT-21090,General Medicine,20,3,Thursday,0,Monday,6,0,Attended
+APT-21091,Neurology,7,2,Wednesday,0,Monday,3,0,Attended
+APT-21092,Orthopedics,3,3,Thursday,3,Thursday,10,1,No-Show
+APT-21093,Gynecology,3,1,Tuesday,0,Monday,8,1,No-Show
+APT-21094,Neurology,6,3,Thursday,0,Monday,11,0,Attended
+APT-21095,Dermatology,0,3,Thursday,1,Tuesday,6,1,No-Show
+APT-21096,Cardiology,10,0,Monday,4,Friday,7,0,Attended
+APT-21097,Ophthalmology,15,3,Thursday,1,Tuesday,1,0,Attended
+APT-21098,General Medicine,18,2,Wednesday,1,Tuesday,3,0,Attended
+APT-21099,Ophthalmology,1,4,Friday,0,Monday,3,0,Attended
+APT-21100,Orthopedics,3,1,Tuesday,1,Tuesday,2,1,No-Show
+APT-21101,Neurology,17,1,Tuesday,2,Wednesday,7,1,No-Show
+APT-21102,Orthopedics,7,4,Friday,2,Wednesday,9,0,Attended
+APT-21103,Dermatology,14,1,Tuesday,1,Tuesday,4,0,Attended
+APT-21104,Orthopedics,2,4,Friday,1,Tuesday,12,0,Attended
+APT-21105,Ophthalmology,25,2,Wednesday,0,Monday,5,0,Attended
+APT-21106,Cardiology,1,2,Wednesday,1,Tuesday,3,1,No-Show
+APT-21107,Orthopedics,10,1,Tuesday,0,Monday,11,0,Attended
+APT-21108,Pediatrics,10,2,Wednesday,3,Thursday,9,0,Attended
+APT-21109,Cardiology,5,1,Tuesday,4,Friday,4,1,No-Show
+APT-21110,Neurology,13,0,Monday,4,Friday,5,0,Attended
+APT-21111,General Medicine,13,1,Tuesday,4,Friday,1,0,Attended
+APT-21112,General Medicine,12,0,Monday,2,Wednesday,11,0,Attended
+APT-21113,Dermatology,5,4,Friday,3,Thursday,12,1,No-Show
+APT-21114,Dermatology,4,4,Friday,1,Tuesday,2,0,Attended
+APT-21115,Pediatrics,5,1,Tuesday,2,Wednesday,12,1,No-Show
+APT-21116,Neurology,3,3,Thursday,1,Tuesday,9,1,No-Show
+APT-21117,Ophthalmology,21,1,Tuesday,2,Wednesday,2,0,Attended
+APT-21118,General Medicine,6,3,Thursday,3,Thursday,5,0,Attended
+APT-21119,General Medicine,10,3,Thursday,1,Tuesday,8,0,Attended
+APT-21120,General Medicine,17,4,Friday,1,Tuesday,3,1,No-Show
+APT-21121,Ophthalmology,3,1,Tuesday,4,Friday,6,1,No-Show
+APT-21122,General Medicine,1,3,Thursday,0,Monday,4,0,Attended
+APT-21123,Orthopedics,3,1,Tuesday,2,Wednesday,11,1,No-Show
+APT-21124,Neurology,11,5,Saturday,4,Friday,7,1,No-Show
+APT-21125,Cardiology,10,0,Monday,2,Wednesday,10,1,No-Show
+APT-21126,Cardiology,12,2,Wednesday,2,Wednesday,3,0,Attended
+APT-21127,Pediatrics,7,3,Thursday,1,Tuesday,6,1,No-Show
+APT-21128,Orthopedics,7,3,Thursday,1,Tuesday,12,0,Attended
+APT-21129,General Medicine,19,0,Monday,4,Friday,10,1,No-Show
+APT-21130,General Medicine,23,4,Friday,2,Wednesday,9,1,No-Show
+APT-21131,Dermatology,9,0,Monday,2,Wednesday,11,0,Attended
+APT-21132,Dermatology,10,2,Wednesday,0,Monday,10,1,No-Show
+APT-21133,Pediatrics,14,1,Tuesday,0,Monday,1,0,Attended
+APT-21134,General Medicine,22,1,Tuesday,4,Friday,3,1,No-Show
+APT-21135,Pediatrics,8,2,Wednesday,1,Tuesday,2,0,Attended
+APT-21136,Orthopedics,14,1,Tuesday,2,Wednesday,8,1,No-Show
+APT-21137,Cardiology,5,0,Monday,0,Monday,7,1,No-Show
+APT-21138,General Medicine,2,0,Monday,3,Thursday,2,0,Attended
+APT-21139,Neurology,5,1,Tuesday,4,Friday,6,0,Attended
+APT-21140,Ophthalmology,26,3,Thursday,2,Wednesday,3,1,No-Show
+APT-21141,Orthopedics,14,4,Friday,0,Monday,8,1,No-Show
+APT-21142,General Medicine,2,0,Monday,2,Wednesday,10,0,Attended
+APT-21143,Ophthalmology,15,1,Tuesday,3,Thursday,3,0,Attended
+APT-21144,Neurology,2,0,Monday,1,Tuesday,10,0,Attended
+APT-21145,Dermatology,12,0,Monday,4,Friday,9,1,No-Show
+APT-21146,Pediatrics,3,3,Thursday,2,Wednesday,1,0,Attended
+APT-21147,Dermatology,2,2,Wednesday,4,Friday,5,0,Attended
+APT-21148,Cardiology,29,0,Monday,2,Wednesday,3,1,No-Show
+APT-21149,Dermatology,6,1,Tuesday,0,Monday,6,0,Attended
+APT-21150,General Medicine,14,0,Monday,1,Tuesday,10,0,Attended
+APT-21151,Neurology,9,3,Thursday,0,Monday,2,0,Attended
+APT-21152,Dermatology,2,4,Friday,4,Friday,9,0,Attended
+APT-21153,General Medicine,7,0,Monday,3,Thursday,6,0,Attended
+APT-21154,Cardiology,2,1,Tuesday,3,Thursday,7,1,No-Show
+APT-21155,Ophthalmology,46,4,Friday,1,Tuesday,5,1,No-Show
+APT-21156,Neurology,16,4,Friday,0,Monday,9,1,No-Show
+APT-21157,Dermatology,8,1,Tuesday,3,Thursday,1,0,Attended
+APT-21158,Pediatrics,13,0,Monday,2,Wednesday,5,0,Attended
+APT-21159,Pediatrics,15,0,Monday,0,Monday,11,1,No-Show
+APT-21160,Neurology,15,2,Wednesday,2,Wednesday,10,0,Attended
+APT-21161,Pediatrics,15,1,Tuesday,0,Monday,11,1,No-Show
+APT-21162,Dermatology,14,0,Monday,1,Tuesday,6,1,No-Show
+APT-21163,Dermatology,9,2,Wednesday,2,Wednesday,7,0,Attended
+APT-21164,Neurology,28,0,Monday,0,Monday,12,1,No-Show
+APT-21165,Dermatology,10,3,Thursday,4,Friday,4,0,Attended
+APT-21166,Ophthalmology,9,1,Tuesday,0,Monday,12,0,Attended
+APT-21167,General Medicine,10,0,Monday,0,Monday,1,0,Attended
+APT-21168,Cardiology,10,2,Wednesday,0,Monday,11,0,Attended
+APT-21169,Ophthalmology,1,1,Tuesday,3,Thursday,8,0,Attended
+APT-21170,Ophthalmology,3,4,Friday,1,Tuesday,10,0,Attended
+APT-21171,Pediatrics,7,2,Wednesday,2,Wednesday,4,0,Attended
+APT-21172,General Medicine,1,1,Tuesday,0,Monday,3,0,Attended
+APT-21173,Neurology,8,3,Thursday,0,Monday,12,0,Attended
+APT-21174,Gynecology,10,1,Tuesday,1,Tuesday,7,1,No-Show
+APT-21175,Pediatrics,1,4,Friday,3,Thursday,12,1,No-Show
+APT-21176,General Medicine,4,1,Tuesday,4,Friday,2,0,Attended
+APT-21177,Dermatology,23,2,Wednesday,0,Monday,8,0,Attended
+APT-21178,Neurology,14,0,Monday,2,Wednesday,6,0,Attended
+APT-21179,Gynecology,13,1,Tuesday,4,Friday,7,0,Attended
+APT-21180,Neurology,21,3,Thursday,1,Tuesday,5,0,Attended
+APT-21181,Gynecology,3,3,Thursday,3,Thursday,9,0,Attended
+APT-21182,Gynecology,2,1,Tuesday,0,Monday,5,0,Attended
+APT-21183,Pediatrics,19,1,Tuesday,4,Friday,11,0,Attended
+APT-21184,Dermatology,8,3,Thursday,3,Thursday,5,0,Attended
+APT-21185,Pediatrics,3,4,Friday,4,Friday,3,0,Attended
+APT-21186,Gynecology,1,0,Monday,3,Thursday,11,0,Attended
+APT-21187,Gynecology,10,2,Wednesday,1,Tuesday,1,1,No-Show
+APT-21188,Orthopedics,7,1,Tuesday,4,Friday,2,0,Attended
+APT-21189,General Medicine,6,4,Friday,1,Tuesday,8,1,No-Show
+APT-21190,Orthopedics,0,0,Monday,1,Tuesday,1,0,Attended
+APT-21191,General Medicine,27,0,Monday,3,Thursday,7,0,Attended
+APT-21192,Cardiology,1,3,Thursday,3,Thursday,5,0,Attended
+APT-21193,Ophthalmology,6,0,Monday,4,Friday,3,0,Attended
+APT-21194,Neurology,5,2,Wednesday,0,Monday,12,0,Attended
+APT-21195,Pediatrics,14,2,Wednesday,3,Thursday,12,0,Attended
+APT-21196,Cardiology,1,1,Tuesday,3,Thursday,11,0,Attended
+APT-21197,Cardiology,13,1,Tuesday,0,Monday,7,0,Attended
+APT-21198,Neurology,10,2,Wednesday,1,Tuesday,9,1,No-Show
+APT-21199,Neurology,4,0,Monday,1,Tuesday,2,1,No-Show
