@@ -717,12 +717,19 @@ def _page_dashboard():
     st.markdown('<div class="card">', unsafe_allow_html=True)
 
     def color_ns(val):
-        v = float(val.replace("%",""))
+        try:
+            v = float(str(val).replace("%", ""))
+        except ValueError:
+            return ""
         if v >= 35: return "color:#DC2626;font-weight:700"
         if v >= 20: return "color:#D97706;font-weight:600"
         return "color:#059669;font-weight:600"
 
-    styled = dept_df.style.applymap(lambda v: color_ns(v), subset=["No-Show %"])
+    # pandas ≥2.1 removed applymap; use map() with fallback
+    try:
+        styled = dept_df.style.map(lambda v: color_ns(v), subset=["No-Show %"])
+    except AttributeError:
+        styled = dept_df.style.applymap(lambda v: color_ns(v), subset=["No-Show %"])
     st.dataframe(styled, use_container_width=True, hide_index=True)
     st.markdown('</div>', unsafe_allow_html=True)
 
@@ -1021,20 +1028,56 @@ def _page_model():
     # ── Feature weights ──
     _section("⚖️", "Feature Importance (Model Weights)", "From logistic regression coefficients")
     try:
-        lr = model.named_steps.get("classifier") or model.named_steps.get("logistic_regression") or model[-1]
+        from sklearn.pipeline import Pipeline
+
+        # Robustly get the classifier and preprocessor regardless of step names
+        def _get_step(pipe, *names):
+            """Return the first matching named step, or fall back to index."""
+            if hasattr(pipe, "named_steps"):
+                for n in names:
+                    if n in pipe.named_steps:
+                        return pipe.named_steps[n]
+            # Try index access
+            try:
+                return pipe[-1]
+            except Exception:
+                return None
+
+        lr  = _get_step(model, "classifier", "logistic_regression", "lr", "clf", "model")
+        pre = _get_step(model, "preprocessor", "columntransformer", "ct", "pre")
+        if lr is None or not hasattr(lr, "coef_"):
+            # Last resort: walk steps looking for coef_
+            for _, step in (model.steps if hasattr(model, "steps") else []):
+                if hasattr(step, "coef_"):
+                    lr = step
+                    break
+        if pre is None:
+            # Walk looking for ColumnTransformer
+            for _, step in (model.steps if hasattr(model, "steps") else []):
+                if hasattr(step, "transformers_"):
+                    pre = step
+                    break
+
         coefs = lr.coef_[0]
         abs_max = max(abs(coefs)) if len(coefs) else 1
 
         feature_names = []
-        pre = model.named_steps.get("preprocessor") or model[0]
-        for name, transformer, cols in pre.transformers_:
-            if hasattr(transformer, "get_feature_names_out"):
-                feature_names.extend([f"{name}_{fn}" for fn in transformer.get_feature_names_out(cols)])
-            else:
-                feature_names.extend(cols if isinstance(cols, list) else [cols])
+        if pre is not None and hasattr(pre, "transformers_"):
+            for t_name, transformer, cols in pre.transformers_:
+                if t_name == "remainder":
+                    continue
+                col_list = cols if isinstance(cols, list) else [cols]
+                if hasattr(transformer, "get_feature_names_out"):
+                    try:
+                        fnames = transformer.get_feature_names_out(col_list)
+                        feature_names.extend([f"{t_name}_{fn}" for fn in fnames])
+                    except Exception:
+                        feature_names.extend(col_list)
+                else:
+                    feature_names.extend(col_list)
 
         if len(feature_names) != len(coefs):
-            feature_names = [f"Feature {i}" for i in range(len(coefs))]
+            feature_names = [f"Feature_{i}" for i in range(len(coefs))]
 
         sorted_pairs = sorted(zip(feature_names, coefs), key=lambda x: abs(x[1]), reverse=True)[:12]
         st.markdown('<div class="card">', unsafe_allow_html=True)
