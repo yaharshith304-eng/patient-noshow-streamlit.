@@ -578,8 +578,8 @@ def _card_close():
     st.markdown('</div>', unsafe_allow_html=True)
 
 def _risk_colors(tier):
-    if tier == "Low":    return "#10B981", "badge-low",    "#059669"
-    if tier == "High":   return "#EF4444", "badge-high",   "#DC2626"
+    if "Low" in str(tier):    return "#10B981", "badge-low",    "#059669"
+    if "High" in str(tier):   return "#EF4444", "badge-high",   "#DC2626"
     return "#F59E0B", "badge-medium", "#D97706"
 
 
@@ -635,7 +635,7 @@ def _page_dashboard():
     model = None
     if _imports_ok:
         try:
-            model = load_trained_model()
+            model, _ = load_trained_model()
         except Exception:
             pass
 
@@ -752,7 +752,7 @@ def _page_predict():
 
     model = None
     try:
-        model = load_trained_model()
+        model, _ = load_trained_model()
     except Exception as e:
         st.error(f"Model load error: {e}")
         return
@@ -793,15 +793,15 @@ def _page_predict():
 
         try:
             result = predict_single_patient(
-                model=model,
+                pipeline=model,
                 waiting_days=wait_days,
-                appt_weekday=appt_wd_int,
-                sched_weekday=sched_wd,
-                appt_month=appt_mon_int,
+                appointment_weekday=appt_wd_int,
+                scheduled_weekday=sched_wd,
+                appointment_month=appt_mon_int,
             )
-            prob  = result["probability"]
+            prob  = result["noshow_probability"]
             tier  = result["risk_tier"]
-            rec   = result.get("recommendation", {})
+            rec   = result.get("recommendations", {})
 
             # ── Store in history ──
             if "history" not in st.session_state:
@@ -826,13 +826,13 @@ def _page_predict():
                 <div class="risk-container">
                   <div class="risk-label-sm">No-Show Probability</div>
                   <div class="risk-pct" style="color:{accent};">{prob*100:.1f}%</div>
-                  <span class="badge {badge_cls}">{tier} Risk</span>
+                  <span class="badge {badge_cls}">{tier}</span>
                 </div>""", unsafe_allow_html=True)
 
             with r2:
                 st.markdown('<div class="card">', unsafe_allow_html=True)
                 st.plotly_chart(
-                    create_gauge_chart(prob, tier),
+                    create_gauge_chart(prob, accent, tier),
                     use_container_width=True,
                 )
                 st.markdown('</div>', unsafe_allow_html=True)
@@ -879,7 +879,7 @@ def _page_batch():
 
     model = None
     try:
-        model = load_trained_model()
+        model, _ = load_trained_model()
     except Exception as e:
         st.error(f"Model load error: {e}")
         return
@@ -905,17 +905,19 @@ def _page_batch():
             st.markdown(f'<div class="info-box">✅ Loaded <b>{len(df)}</b> rows — running predictions…</div>',
                         unsafe_allow_html=True)
 
-            results_df = predict_batch_appointments(model, df)
+            results_df, batch_summary = predict_batch_appointments(model, df)
 
             # ── Summary stats ──
-            if "RiskTier" in results_df.columns:
-                tier_counts = results_df["RiskTier"].value_counts()
+            if "Risk_Level" in results_df.columns:
                 _section("📊", "Risk Distribution Summary")
                 cols = st.columns(3)
-                tiers = [("🟢 Low", "Low","#10B981"), ("🟡 Medium","Medium","#F59E0B"), ("🔴 High","High","#EF4444")]
-                for col, (label, tier, color) in zip(cols, tiers):
-                    cnt = int(tier_counts.get(tier, 0))
-                    pct = cnt/len(results_df)*100
+                tiers = [
+                    ("🟢 Low Risk", batch_summary.get("low_risk_count", 0), "#10B981"),
+                    ("🟡 Medium Risk", batch_summary.get("medium_risk_count", 0), "#F59E0B"),
+                    ("🔴 High Risk", batch_summary.get("high_risk_count", 0), "#EF4444"),
+                ]
+                for col, (label, cnt, color) in zip(cols, tiers):
+                    pct = (cnt / len(results_df) * 100) if len(results_df) else 0
                     with col:
                         st.markdown(f"""
                         <div class="kpi-card" style="text-align:center;">
@@ -927,7 +929,7 @@ def _page_batch():
 
                 # Pie chart
                 st.markdown('<div class="card">', unsafe_allow_html=True)
-                st.plotly_chart(create_batch_pie_chart(results_df), use_container_width=True)
+                st.plotly_chart(create_batch_pie_chart(batch_summary), use_container_width=True)
                 st.markdown('</div>', unsafe_allow_html=True)
 
             # Full table
@@ -999,7 +1001,7 @@ def _page_model():
 
     model = None
     try:
-        model = load_trained_model()
+        model, _ = load_trained_model()
         summary = get_model_summary(model)
     except Exception as e:
         st.error(f"Model load error: {e}")
