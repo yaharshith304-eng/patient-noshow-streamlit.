@@ -61,10 +61,13 @@ html, body, [class*="css"], .stApp {
   background-attachment: fixed;
 }
 
-/* ── Hide default Streamlit chrome ── */
-#MainMenu, footer, header { visibility: hidden; }
+/* ── Hide default Streamlit chrome, keep sidebar toggle visible ── */
+#MainMenu, footer { visibility: hidden; }
+header[data-testid="stHeader"] {
+  background: transparent !important;
+}
 .block-container {
-  padding: 1.8rem 2.5rem 2.5rem 2.5rem !important;
+  padding: 1.2rem 2.5rem 2.5rem 2.5rem !important;
   max-width: 1380px;
 }
 
@@ -440,20 +443,36 @@ html, body, [class*="css"], .stApp {
    BUTTONS
 ══════════════════════════════════════ */
 .stButton > button {
-  background: linear-gradient(135deg, #1E40AF 0%, #3B82F6 100%) !important;
-  color: white !important;
-  border: none !important;
   border-radius: 10px !important;
-  padding: 10px 24px !important;
+  padding: 9px 18px !important;
   font-weight: 700 !important;
-  font-size: 0.9rem !important;
-  box-shadow: 0 4px 14px rgba(59,130,246,0.35) !important;
+  font-size: 0.85rem !important;
   transition: all 0.2s ease !important;
   letter-spacing: 0.01em !important;
 }
-.stButton > button:hover {
+.stButton > button[kind="primary"],
+.stButton > button:not([kind="secondary"]) {
+  background: linear-gradient(135deg, #1E40AF 0%, #3B82F6 100%) !important;
+  color: white !important;
+  border: none !important;
+  box-shadow: 0 4px 14px rgba(59,130,246,0.35) !important;
+}
+.stButton > button[kind="primary"]:hover,
+.stButton > button:not([kind="secondary"]):hover {
   transform: translateY(-2px) !important;
   box-shadow: 0 8px 20px rgba(59,130,246,0.45) !important;
+}
+.stButton > button[kind="secondary"] {
+  background: #FFFFFF !important;
+  color: #334155 !important;
+  border: 1px solid #CBD5E1 !important;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05) !important;
+}
+.stButton > button[kind="secondary"]:hover {
+  background: #EFF6FF !important;
+  color: #1E40AF !important;
+  border-color: #93C5FD !important;
+  transform: translateY(-1px) !important;
 }
 
 /* ══════════════════════════════════════
@@ -586,7 +605,23 @@ def _risk_colors(tier):
 # ─────────────────────────────────────────────────────────
 # SIDEBAR
 # ─────────────────────────────────────────────────────────
+NAV_PAGES = [
+    "📊  Dashboard",
+    "🔮  Patient Prediction",
+    "📂  Batch Prediction",
+    "🕑  Session History",
+    "🧠  Model Architecture",
+]
+
+
+def _set_page(page_name):
+    st.session_state["nav"] = page_name
+
+
 def _build_sidebar():
+    if "nav" not in st.session_state:
+        st.session_state["nav"] = NAV_PAGES[0]
+
     with st.sidebar:
         st.markdown("""
         <div class="sidebar-brand">
@@ -597,8 +632,7 @@ def _build_sidebar():
 
         nav = st.radio(
             "NAVIGATION",
-            ["📊  Dashboard", "🔮  Patient Prediction", "📂  Batch Prediction",
-             "🕑  Session History", "🧠  Model Architecture"],
+            NAV_PAGES,
             key="nav",
             label_visibility="visible",
         )
@@ -1109,11 +1143,30 @@ def _page_model():
                 </div>""", unsafe_allow_html=True)
 
 
+def _render_top_nav(current_nav):
+    """Render horizontal quick-navigation bar so all pages are accessible even when sidebar is collapsed."""
+    cols = st.columns(len(NAV_PAGES))
+    for col, page in zip(cols, NAV_PAGES):
+        with col:
+            is_active = (page == current_nav)
+            btn_type = "primary" if is_active else "secondary"
+            if st.button(
+                page,
+                key=f"topnav_{page}",
+                use_container_width=True,
+                type=btn_type,
+                on_click=_set_page,
+                args=(page,),
+            ):
+                pass
+
+
 # ─────────────────────────────────────────────────────────
 # MAIN ROUTER
 # ─────────────────────────────────────────────────────────
 def main():
     nav = _build_sidebar()
+    _render_top_nav(nav)
 
     if nav.startswith("📊"):
         _page_dashboard()
