@@ -1028,41 +1028,27 @@ def _page_model():
     # ── Feature weights ──
     _section("⚖️", "Feature Importance (Model Weights)", "From logistic regression coefficients")
     try:
-        from sklearn.pipeline import Pipeline
+        # Use .steps list directly — avoids named_steps key-name guessing entirely
+        # model.steps = [(name, estimator), ...] → index by position
+        if not hasattr(model, "steps"):
+            raise ValueError(f"Model is {type(model).__name__}, not a Pipeline")
 
-        # Robustly get the classifier and preprocessor regardless of step names
-        def _get_step(pipe, *names):
-            """Return the first matching named step, or fall back to index."""
-            if hasattr(pipe, "named_steps"):
-                for n in names:
-                    if n in pipe.named_steps:
-                        return pipe.named_steps[n]
-            # Try index access
-            try:
-                return pipe[-1]
-            except Exception:
-                return None
+        # Walk steps: find classifier (has coef_) and preprocessor (has transformers_)
+        lr, pre = None, None
+        for step_name, step_obj in model.steps:
+            if hasattr(step_obj, "coef_"):
+                lr = step_obj
+            if hasattr(step_obj, "transformers_"):
+                pre = step_obj
 
-        lr  = _get_step(model, "classifier", "logistic_regression", "lr", "clf", "model")
-        pre = _get_step(model, "preprocessor", "columntransformer", "ct", "pre")
-        if lr is None or not hasattr(lr, "coef_"):
-            # Last resort: walk steps looking for coef_
-            for _, step in (model.steps if hasattr(model, "steps") else []):
-                if hasattr(step, "coef_"):
-                    lr = step
-                    break
-        if pre is None:
-            # Walk looking for ColumnTransformer
-            for _, step in (model.steps if hasattr(model, "steps") else []):
-                if hasattr(step, "transformers_"):
-                    pre = step
-                    break
+        if lr is None:
+            raise ValueError("No classifier with coef_ found in pipeline steps")
 
         coefs = lr.coef_[0]
         abs_max = max(abs(coefs)) if len(coefs) else 1
 
         feature_names = []
-        if pre is not None and hasattr(pre, "transformers_"):
+        if pre is not None:
             for t_name, transformer, cols in pre.transformers_:
                 if t_name == "remainder":
                     continue
